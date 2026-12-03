@@ -10,7 +10,7 @@ pair_style hybrid/overlay eam/fs tabgap nep#sw
 pair_coeff * * eam/fs Sb-Si.eam.fs Si Sb 
 pair_coeff * * tabgap Sb-Si.tabgap Si Sb no yes 
 #pair_coeff * * sw Si.sw Si NULL
-pair_coeff * * nep nep.txt Si NULL
+pair_coeff * * nep ../../Si/nep.txt Si NULL
 
 
 fix NVT all npt temp 1000 300 0.1 iso 0.0 0.0 1.0

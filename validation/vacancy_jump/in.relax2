@@ -1,0 +1,32 @@
+units metal
+atom_style	atomic
+boundary	p p p
+
+read_data  ${input}	
+
+# pure Si (X=Si): only NEP, type 2 is also Si (eam/tabgap give zero for Si-Si)
+if "${X} == Si" then &
+  "pair_style nep" &
+  "pair_coeff * * ../../Si/nep.txt Si Si" &
+else &
+  "pair_style hybrid/overlay eam/fs tabgap nep" &
+  "pair_coeff * * eam/fs ../../${X}/${X}-Si.eam.fs Si ${X}" &
+  "pair_coeff * * tabgap ../../${X}/${X}-Si.tabgap Si ${X} no yes" &
+  "pair_coeff * * nep ../../Si/nep.txt Si NULL"
+
+
+thermo 100
+
+dump myDump all atom 100 dump.lammpstrj
+#timestep 0.001
+min_style fire
+#min_style 	cg
+#min_modify dmax 0.001
+fix 1 all recenter INIT INIT INIT
+#fix 2 all box/relax aniso 0.0 #vmax 0.1
+minimize 1.0e-8 0 20000 20000
+
+write_data ${output}
+
+clear
+

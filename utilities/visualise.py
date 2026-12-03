@@ -20,8 +20,8 @@ def plot_2b(data, save_data=False):
     colours = [colormap(i) for i in np.linspace(0, 0.96, len(data['energies_2b']))]
     epot_min = []
     for i, (pair, epot) in enumerate(data['energies_2b'].items()):
-        ax[0].plot(data['distances_2b'], epot, label=pair, color=colours[i])
-        ax[1].plot(data['distances_2b'], epot, label=pair, color=colours[i])
+        ax[0].plot(data['distances_2b'], epot, label='-'.join(pair), color=colours[i])
+        ax[1].plot(data['distances_2b'], epot, label='-'.join(pair), color=colours[i])
         epot_min.append(min(epot))
         if save_data:
             datfile = f'pair_potential_{"".join(pair)}.dat'

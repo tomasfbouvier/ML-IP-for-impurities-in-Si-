@@ -1,0 +1,62 @@
+# Simple LAMMPS input file for Langevin dynamics
+
+# Initialize simulation
+units           metal
+atom_style      atomic
+boundary        p p p
+
+atom_modify 	map yes
+read_data       start.lammps
+
+
+variable i universe 0 1 2 3 4 5 6 7 8 9   # one per partition; energy E = E0 + i
+variable E equal ${E0}+$i
+variable vel_mag equal sqrt($E*2.0/28.0855)*98.0855
+variable vx equal v_vel_mag*${dx}
+variable vy equal v_vel_mag*${dy}
+variable vz equal v_vel_mag*${dz}
+
+variable        timee equal time
+#pair_style      quip
+#pair_coeff	* * Si_mod-GAP.xml  "Potential xml_label=GAP_2017_6_17_60_4_3_56_165" 14
+pair_style nep 
+pair_coeff * * nep_15_11_final.txt Si
+
+
+#pair_style	sw
+#pair_coeff	* * Si.sw Si
+
+#fix 2 all momentum 101 linear 1 1 1 angular
+
+group		mypka id ${PKA}
+velocity	mypka set v_vx v_vy v_vz sum no units box
+
+
+region      interior block 2 40 2 40 2 40
+region	  	exterior block 2 40 2 40 2 40 side out
+group       interior_atoms region interior
+group		exterior_atoms region exterior
+
+fix		    1 interior_atoms nve
+#fix	        3 exterior_atoms nvt temp 30.0 30.0 0.3 
+
+fix              3 exterior_atoms langevin 30 30 0.1 699483
+fix              4 exterior_atoms nve
+fix		adt all dt/reset 1 NULL 0.0005 0.05 emax 0.5 units box
+# Define output files
+dump            4 all custom 10 movie.$E.lammps id type x y z vx vy vz
+thermo		50
+thermo_style	custom step time dt temp press vol
+thermo_modify	line one flush yes
+fix myhalt all halt 10 v_timee >= 6 error continue
+# Run simulation
+run             200000
+
+#unfix myhalt
+#unfix 1
+
+#fix		1 all nvt temp 100 0.1 0.3
+#timestep 0.003
+#run 1934
+
+write_data      end.$E#.lammps

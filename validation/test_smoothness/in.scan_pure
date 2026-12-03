@@ -9,7 +9,7 @@ read_data       vac.data
 
 
 pair_style nep
-pair_coeff * * nep.txt Si 
+pair_coeff * * ../../Si/nep.txt Si 
 
 
 thermo_modify   norm no           # total energy, not per atom

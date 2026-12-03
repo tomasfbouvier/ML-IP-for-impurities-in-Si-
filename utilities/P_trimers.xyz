@@ -1,0 +1,395 @@
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=a triplet=Si-Si-P rij=1.828 rik=3.797 theta=85.55 rjk=4.084 pbc="T T T"
+Si       7.50000000       7.50000000       7.50000000
+Si       9.32812500       7.50000000       7.50000000
+P        7.79439270      11.28544485       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=a triplet=Si-Si-P rij=1.828 rik=3.853 theta=83.28 rjk=4.067 pbc="T T T"
+Si       7.50000000       7.50000000       7.50000000
+Si       9.32812500       7.50000000       7.50000000
+P        7.95090705      11.32665064       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=a triplet=Si-Si-P rij=1.884 rik=3.572 theta=141.68 rjk=5.184 pbc="T T T"
+Si       7.50000000       7.50000000       7.50000000
+Si       9.38437500       7.50000000       7.50000000
+P        4.69764553       9.71474613       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=a triplet=Si-Si-P rij=1.884 rik=3.853 theta=86.54 rjk=4.186 pbc="T T T"
+Si       7.50000000       7.50000000       7.50000000
+Si       9.38437500       7.50000000       7.50000000
+P        7.73242938      11.34610827       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=a triplet=Si-Si-P rij=1.884 rik=3.909 theta=78.29 rjk=3.98 pbc="T T T"
+Si       7.50000000       7.50000000       7.50000000
+Si       9.38437500       7.50000000       7.50000000
+P        8.29347522      11.32800339       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=a triplet=Si-Si-P rij=1.884 rik=3.966 theta=78.21 rjk=4.028 pbc="T T T"
+Si       7.50000000       7.50000000       7.50000000
+Si       9.38437500       7.50000000       7.50000000
+P        8.31038034      11.38194092       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=a triplet=Si-Si-P rij=1.884 rik=4.247 theta=88.12 rjk=4.589 pbc="T T T"
+Si       7.50000000       7.50000000       7.50000000
+Si       9.38437500       7.50000000       7.50000000
+P        7.63916701      11.74459419       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=a triplet=Si-Si-P rij=1.941 rik=2.109 theta=107.48 rjk=3.267 pbc="T T T"
+Si       7.50000000       7.50000000       7.50000000
+Si       9.44062500       7.50000000       7.50000000
+P        6.86631900       9.51194217       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=a triplet=Si-Si-P rij=1.941 rik=2.166 theta=109.6 rjk=3.358 pbc="T T T"
+Si       7.50000000       7.50000000       7.50000000
+Si       9.44062500       7.50000000       7.50000000
+P        6.77336419       9.54008138       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=a triplet=Si-Si-P rij=1.941 rik=2.278 theta=106.13 rjk=3.378 pbc="T T T"
+Si       7.50000000       7.50000000       7.50000000
+Si       9.44062500       7.50000000       7.50000000
+P        6.86701042       9.68841900       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=a triplet=Si-Si-P rij=1.941 rik=2.728 theta=104.65 rjk=3.726 pbc="T T T"
+Si       7.50000000       7.50000000       7.50000000
+Si       9.44062500       7.50000000       7.50000000
+P        6.81005385      10.13943940       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=a triplet=Si-Si-P rij=1.941 rik=3.178 theta=105.47 rjk=4.142 pbc="T T T"
+Si       7.50000000       7.50000000       7.50000000
+Si       9.44062500       7.50000000       7.50000000
+P        6.65243689      10.56302388       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=a triplet=Si-Si-P rij=1.997 rik=3.009 theta=109.0 rjk=4.118 pbc="T T T"
+Si       7.50000000       7.50000000       7.50000000
+Si       9.49687500       7.50000000       7.50000000
+P        6.52004462      10.34535153       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=a triplet=Si-Si-P rij=2.053 rik=2.784 theta=107.28 rjk=3.92 pbc="T T T"
+Si       7.50000000       7.50000000       7.50000000
+Si       9.55312500       7.50000000       7.50000000
+P        6.67283154      10.15867194       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=a triplet=Si-Si-P rij=2.053 rik=3.122 theta=103.45 rjk=4.116 pbc="T T T"
+Si       7.50000000       7.50000000       7.50000000
+Si       9.55312500       7.50000000       7.50000000
+P        6.77407539      10.53630318       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=1.941 rik=3.237 theta=158.62 rjk=5.094 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.44062500       7.50000000       7.50000000
+Si       4.48528925       8.67993504       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=1.997 rik=3.444 theta=178.88 rjk=5.441 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.49687500       7.50000000       7.50000000
+Si       4.05641375       7.56762335       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=2.053 rik=3.2 theta=178.88 rjk=5.253 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.55312500       7.50000000       7.50000000
+Si       4.30096064       7.56282106       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=2.109 rik=4.347 theta=16.88 rjk=2.407 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.60937500       7.50000000       7.50000000
+Si      11.65958841       8.76179735       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=2.109 rik=3.322 theta=178.88 rjk=5.431 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.60937500       7.50000000       7.50000000
+Si       4.17852997       7.56522529       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=2.166 rik=4.401 theta=16.88 rjk=2.412 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.66562500       7.50000000       7.50000000
+Si      11.71168114       8.77759951       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=2.166 rik=3.31 theta=178.88 rjk=5.476 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.66562500       7.50000000       7.50000000
+Si       4.19036588       7.56499287       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=2.222 rik=3.587 theta=169.88 rjk=5.788 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.72187500       7.50000000       7.50000000
+Si       3.96853062       8.13064042       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=2.222 rik=3.05 theta=178.88 rjk=5.272 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.72187500       7.50000000       7.50000000
+Si       4.45015799       7.55989120       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=2.278 rik=2.69 theta=178.88 rjk=4.968 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.77812500       7.50000000       7.50000000
+Si       4.81058772       7.55281327       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=2.334 rik=4.023 theta=178.88 rjk=6.357 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.83437500       7.50000000       7.50000000
+Si       3.47787910       7.57898431       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=2.391 rik=4.023 theta=178.88 rjk=6.413 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.89062500       7.50000000       7.50000000
+Si       3.47787910       7.57898431       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=2.616 rik=4.423 theta=21.38 rjk=2.204 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.11562500       7.50000000       7.50000000
+Si      11.61898651       9.11214024       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=2.616 rik=3.035 theta=178.88 rjk=5.65 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.11562500       7.50000000       7.50000000
+Si       4.46561044       7.55958776       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=2.672 rik=3.436 theta=178.88 rjk=6.108 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.17187500       7.50000000       7.50000000
+Si       4.06461510       7.56746229       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=2.728 rik=4.443 theta=21.38 rjk=2.147 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.22812500       7.50000000       7.50000000
+Si      11.63720299       9.11927004       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=2.784 rik=4.395 theta=21.38 rjk=2.068 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.28437500       7.50000000       7.50000000
+Si      11.59232165       9.10170382       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=2.897 rik=2.896 theta=178.88 rjk=5.793 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.39687500       7.50000000       7.50000000
+Si       4.60407231       7.55686872       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=3.122 rik=3.025 theta=178.88 rjk=6.147 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.62187500       7.50000000       7.50000000
+Si       4.47537695       7.55939597       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=g triplet=P-Si-Si rij=4.472 rik=3.663 theta=178.88 rjk=8.134 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      11.97187500       7.50000000       7.50000000
+Si       3.83799256       7.57191259       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=fh triplet=P-Si-Si rij=2.025 rik=2.025 theta=98.63 rjk=3.071 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.52500000       7.50000000       7.50000000
+Si       7.19625000       9.50208914       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=fh triplet=P-Si-Si rij=2.175 rik=2.175 theta=98.63 rjk=3.299 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.67500000       7.50000000       7.50000000
+Si       7.17375000       9.65039204       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=fh triplet=P-Si-Si rij=2.175 rik=2.625 theta=87.13 rjk=3.324 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.67500000       7.50000000       7.50000000
+Si       7.63125000      10.12171670       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=fh triplet=P-Si-Si rij=2.175 rik=2.925 theta=81.37 rjk=3.373 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.67500000       7.50000000       7.50000000
+Si       7.93875000      10.39190654       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=fh triplet=P-Si-Si rij=2.175 rik=3.375 theta=130.54 rjk=5.066 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.67500000       7.50000000       7.50000000
+Si       5.30625000      10.06477795       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=fh triplet=P-Si-Si rij=2.325 rik=2.325 theta=81.37 rjk=3.031 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.82500000       7.50000000       7.50000000
+Si       7.84875000       9.79869494       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=fh triplet=P-Si-Si rij=2.475 rik=2.475 theta=75.52 rjk=3.031 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.97500000       7.50000000       7.50000000
+Si       8.11875000       9.89640845       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=fh triplet=P-Si-Si rij=2.925 rik=2.925 theta=130.54 rjk=5.314 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.42500000       7.50000000       7.50000000
+Si       5.59875000       9.72280756       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=fh triplet=P-Si-Si rij=2.925 rik=2.925 theta=69.51 rjk=3.335 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.42500000       7.50000000       7.50000000
+Si       8.52375000      10.23999287       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=fh triplet=P-Si-Si rij=3.075 rik=3.075 theta=69.51 rjk=3.506 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.57500000       7.50000000       7.50000000
+Si       8.57625000      10.38050533       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.45 rik=2.45 theta=62 rjk=2.524 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.95000000       7.50000000       7.50000000
+Si       8.65020533       9.66322160       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.45 rik=2.45 theta=67 rjk=2.704 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.95000000       7.50000000       7.50000000
+Si       8.45729126       9.75523689       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.45 rik=2.45 theta=72 rjk=2.88 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.95000000       7.50000000       7.50000000
+Si       8.25709164       9.83008846       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.45 rik=2.45 theta=77 rjk=3.05 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.95000000       7.50000000       7.50000000
+Si       8.05113008       9.88720666       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.55 rik=2.55 theta=62 rjk=2.627 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.05000000       7.50000000       7.50000000
+Si       8.69715249       9.75151636       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.55 rik=2.55 theta=67 rjk=2.815 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.05000000       7.50000000       7.50000000
+Si       8.49636438       9.84728738       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.55 rik=2.55 theta=72 rjk=2.998 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.05000000       7.50000000       7.50000000
+Si       8.28799334       9.92519412       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.55 rik=2.55 theta=77 rjk=3.175 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.05000000       7.50000000       7.50000000
+Si       8.07362519       9.98464367       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.65 rik=2.65 theta=62 rjk=2.73 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.15000000       7.50000000       7.50000000
+Si       8.74409964       9.83981112       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.65 rik=2.65 theta=67 rjk=2.925 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.15000000       7.50000000       7.50000000
+Si       8.53543749       9.93933786       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.65 rik=2.65 theta=72 rjk=3.115 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.15000000       7.50000000       7.50000000
+Si       8.31889504      10.02029977       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.65 rik=2.65 theta=77 rjk=3.299 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.15000000       7.50000000       7.50000000
+Si       8.09612029      10.08208067       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.45 rik=2.65 theta=62 rjk=2.632 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.95000000       7.50000000       7.50000000
+Si       8.74409964       9.83981112       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.45 rik=2.65 theta=67 rjk=2.82 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.95000000       7.50000000       7.50000000
+Si       8.53543749       9.93933786       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.45 rik=2.65 theta=72 rjk=3.002 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.95000000       7.50000000       7.50000000
+Si       8.31889504      10.02029977       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.45 rik=2.65 theta=77 rjk=3.179 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si       9.95000000       7.50000000       7.50000000
+Si       8.09612029      10.08208067       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.5 rik=2.5 theta=170 rjk=4.981 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.00000000       7.50000000       7.50000000
+Si       5.03798062       7.93412044       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.5 rik=2.5 theta=175 rjk=4.995 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.00000000       7.50000000       7.50000000
+Si       5.00951325       7.71788936       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.5 rik=2.5 theta=180 rjk=5.0 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.00000000       7.50000000       7.50000000
+Si       5.00000000       7.50000000       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.6 rik=2.6 theta=170 rjk=5.18 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.10000000       7.50000000       7.50000000
+Si       4.93949984       7.95148526       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.6 rik=2.6 theta=175 rjk=5.195 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.10000000       7.50000000       7.50000000
+Si       4.90989378       7.72660493       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.6 rik=2.6 theta=180 rjk=5.2 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.10000000       7.50000000       7.50000000
+Si       4.90000000       7.50000000       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.5 rik=2.7 theta=170 rjk=5.18 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.00000000       7.50000000       7.50000000
+Si       4.84101907       7.96885008       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.5 rik=2.7 theta=175 rjk=5.195 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.00000000       7.50000000       7.50000000
+Si       4.81027432       7.73532051       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=2.5 rik=2.7 theta=180 rjk=5.2 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      10.00000000       7.50000000       7.50000000
+Si       4.80000000       7.50000000       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=3.6 rik=3.6 theta=136 rjk=6.676 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      11.10000000       7.50000000       7.50000000
+Si       4.91037672      10.00077013       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=3.6 rik=3.6 theta=143 rjk=6.828 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      11.10000000       7.50000000       7.50000000
+Si       4.62491216       9.66653408       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=3.6 rik=3.6 theta=150 rjk=6.955 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      11.10000000       7.50000000       7.50000000
+Si       4.38230855       9.30000000       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=3.8 rik=3.8 theta=136 rjk=7.047 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      11.30000000       7.50000000       7.50000000
+Si       4.76650876      10.13970181       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=3.8 rik=3.8 theta=143 rjk=7.207 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      11.30000000       7.50000000       7.50000000
+Si       4.46518506       9.78689709       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=3.8 rik=3.8 theta=150 rjk=7.341 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      11.30000000       7.50000000       7.50000000
+Si       4.20910347       9.40000000       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=3.6 rik=3.8 theta=136 rjk=6.862 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      11.10000000       7.50000000       7.50000000
+Si       4.76650876      10.13970181       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=3.6 rik=3.8 theta=143 rjk=7.018 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      11.10000000       7.50000000       7.50000000
+Si       4.46518506       9.78689709       7.50000000
+3
+Lattice="15.0 0.0 0.0 0.0 15.0 0.0 0.0 0.0 15.0" Properties=species:S:1:pos:R:3 config_type=P_trimer panel=hex triplet=P-Si-Si rij=3.6 rik=3.8 theta=150 rjk=7.148 pbc="T T T"
+P        7.50000000       7.50000000       7.50000000
+Si      11.10000000       7.50000000       7.50000000
+Si       4.20910347       9.40000000       7.50000000

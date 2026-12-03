@@ -4,10 +4,7 @@ boundary	p p p
 
 read_data  ${input}	
 
-pair_style hybrid/overlay eam/fs tabgap nep
-pair_coeff * * eam/fs ../../${X}/${X}-Si.eam.fs Si ${X} 
-pair_coeff * * tabgap ../../${X}/${X}-Si.tabgap Si ${X} no yes 
-pair_coeff * * nep nep.txt Si NULL 
+include potential.mod
 
 #min_style fire
 #min_style cg
@@ -20,15 +17,15 @@ min_style 	fire
 #min_modify dmax 0.1
 #fix 1 all recenter INIT INIT INIT
 #fix 2 all box/relax aniso 0.0 #vmax 0.1
-velocity all create 50.0 4928459 rot yes dist gaussian
-fix 1 all npt temp 50.0 0.1 0.1 iso 0.0 0.0 1.0
+velocity all create 100.0 4928459 rot yes dist gaussian
+fix 1 all npt temp 100.0 0.1 0.1 iso 0.0 0.0 1.0
 
 
 
 dump myDump all atom 100 dump.lammpstrj
 
 
-run 5000
+run 10000
 thermo 10
 thermo_style custom step pe atoms
 thermo_modify	line one flush yes format 1 "ec %8lu" format float "%20.10g" lost warn

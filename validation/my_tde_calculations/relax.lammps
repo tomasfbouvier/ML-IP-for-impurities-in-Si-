@@ -1,0 +1,56 @@
+# Simple LAMMPS input file for Langevin dynamics
+
+# Initialize simulation
+units           metal
+atom_style      atomic
+boundary        p p p
+
+timestep	0.001
+
+read_data       start.lammps
+#velocity all create 30.0 4928459 mom yes rot yes dist gaussian
+
+
+#pair_style      quip
+#pair_coeff	* * Si_mod-GAP.xml  "Potential xml_label=GAP_2017_6_17_60_4_3_56_165" 14
+
+pair_style nep 
+pair_coeff * * nep_11_11_final.txt Si
+
+
+#pair_style      sw
+#pair_coeff	* * Si.sw Si
+
+min_style 	cg
+min_modify dmax 0.001
+
+minimize 1.0e-6 1.0e-7 100000 1000000
+
+velocity        all create 30.0 19678883 rot yes dist gaussian
+
+thermo 50
+thermo_modify	line one flush yes format 1 "ec %8lu" format float "%20.10g" lost warn
+
+
+fix 2 all nvt temp 30 30 $(100.0*dt)
+
+run 30000
+unfix 2
+write_data start.lammps
+
+fix 2 all npt temp 30 30 $(100.0*dt) iso 0.0 0.0 $(1000.0*dt)
+
+run 30000
+
+unfix 2
+write_data Sirelaxed2.data
+
+fix 2 all npt temp 30 30 $(100.0*dt) iso 0.0 0.0 $(3000.0*dt)
+
+run 30000
+
+#fix 1 interior_atoms nvt temp 300.0 300.0 $(100.0*dt)
+#fix 1 interior_atoms temp/berendsen 300.0 300.0 $(100.0*dt)
+#fix 2 interior_atoms nve
+write_data start.lammps
+

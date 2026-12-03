@@ -1,30 +1,30 @@
-LAMMPS (30 Mar 2026)
+LAMMPS (30 Sep 2026 - Update 1)
 Processor partition = 15
 OMP_NUM_THREADS environment is not set. Defaulting to 1 thread.
   using 1 OpenMP thread(s) per MPI task
 Reading data file ...
-  triclinic box = (-0.0068505653 -0.015740142 -0.016985396) to (16.411903 16.417476 16.417815) with tilt (0.017679304 -0.019481212 -0.022175558)
+  triclinic box = (0.004117635 -0.014239026 -0.014191652) to (16.400935 16.415975 16.415021) with tilt (0.017676074 -0.019474589 -0.022168019)
   1 by 1 by 1 MPI processor grid
   reading atoms ...
   217 atoms
   reading velocities ...
   217 velocities
-  read_data CPU = 0.059 seconds
+  read_data CPU = 0.006 seconds
 tabGAP settings: neighbor list sorting 1 cached 3b spline 1
-Reading eam/fs potential file ../../Bi/Bi-Si.eam.fs with DATE: 2026-10-26
+Reading eam/fs potential file ../../P/P-Si.eam.fs with DATE: 2026-12-02
 tabGAP coeff: type 1 is element Si
-tabGAP coeff: type 2 is element Bi
+tabGAP coeff: type 2 is element P
 tabGAP read_file: reading potential file...
-Reading tabgap potential file ../../Bi/Bi-Si.tabgap with DATE: 2026-10-26
+Reading tabgap potential file ../../P/P-Si.tabgap with DATE: 2026-12-02
 tabGAP read_file: e0 for element Si type 1 is 0
-tabGAP read_file: e0 for element Bi type 2 is -0.0501048
+tabGAP read_file: e0 for element P type 2 is -1.88721
 tabGAP read_file: expecting to read in 0 2b potentials and 6 3b potentials
 tabGAP read_file: reading 3b potential 0: Si Si Si
-tabGAP read_file: reading 3b potential 1: Si Si Bi
-tabGAP read_file: reading 3b potential 2: Si Bi Bi
-tabGAP read_file: reading 3b potential 3: Bi Si Si
-tabGAP read_file: reading 3b potential 4: Bi Si Bi
-tabGAP read_file: reading 3b potential 5: Bi Bi Bi
+tabGAP read_file: reading 3b potential 1: Si Si P
+tabGAP read_file: reading 3b potential 2: Si P P
+tabGAP read_file: reading 3b potential 3: P Si Si
+tabGAP read_file: reading 3b potential 4: P Si P
+tabGAP read_file: reading 3b potential 5: P P P
 tabGAP read_file: done
 tabGAP coeff: done reading coefficients
 WARNING: No fixes with time integration, atoms won't move
@@ -35,32 +35,37 @@ Neighbor list info ...
   master list distance cutoff = 7
   ghost atom cutoff = 7
   binsize = 3.5, bins = 5 5 5
-  3 neighbor lists, perpetual/occasional/extra = 3 0 0
-  (1) pair eam/fs, perpetual, half/full from (2)
-      attributes: half, newton on, cut 7
+  4 neighbor lists, perpetual/occasional/extra = 4 0 0
+  (1) pair eam/fs, perpetual, half/full from (4)
+      attributes: half, newton on
       pair build: halffull/newton/tri
       stencil: none
       bin: none
-  (2) pair tabgap, perpetual
-      attributes: full, newton on
-      pair build: full/bin/atomonly
-      stencil: full/bin/3d
-      bin: standard
-  (3) pair nep, perpetual, skip from (2)
+  (2) pair tabgap, perpetual, trim from (4)
+      attributes: full, newton on, cut 6.5
+      pair build: trim
+      stencil: none
+      bin: none
+  (3) pair nep, perpetual, skip from (4)
       attributes: full, newton on
       pair build: skip
       stencil: none
       bin: none
+  (4) neighbor class addition, perpetual
+      attributes: full, newton on
+      pair build: full/bin/atomonly
+      stencil: full/bin/3d
+      bin: standard
 Setting up Verlet run ...
   Unit style    : metal
   Current step  : 0
   Time step     : 0.001
-Per MPI rank memory allocation (min/avg/max) = 7.631 | 7.631 | 7.631 Mbytes
+Per MPI rank memory allocation (min/avg/max) = 5.136 | 5.136 | 5.136 Mbytes
    Step          Temp          E_pair         E_mol          TotEng         Press     
-         0   0.014871313   -1170.5662      0             -1170.5657     -71.596834    
-Loop time of 9.45e-07 on 1 procs for 0 steps with 217 atoms
+         0   0.011767099   -1174.7347      0             -1174.7344     -46.669879    
+Loop time of 2.007e-06 on 1 procs for 0 steps with 217 atoms
 
-211.6% CPU use with 1 MPI tasks x 1 OpenMP threads
+149.5% CPU use with 1 MPI tasks x 1 OpenMP threads
 
 MPI task timing breakdown:
 Section |  min time  |  avg time  |  max time  |%varavg| %total
@@ -70,19 +75,19 @@ Neigh   | 0          | 0          | 0          |   0.0 |  0.00
 Comm    | 0          | 0          | 0          |   0.0 |  0.00
 Output  | 0          | 0          | 0          |   0.0 |  0.00
 Modify  | 0          | 0          | 0          |   0.0 |  0.00
-Other   |            | 9.45e-07   |            |       |100.00
+Other   |            | 2.007e-06  |            |       |100.00
 
 Nlocal:            217 ave         217 max         217 min
 Histogram: 1 0 0 0 0 0 0 0 0 0
 Nghost:           1310 ave        1310 max        1310 min
 Histogram: 1 0 0 0 0 0 0 0 0 0
-Neighs:           7653 ave        7653 max        7653 min
+Neighs:           7654 ave        7654 max        7654 min
 Histogram: 1 0 0 0 0 0 0 0 0 0
-FullNghs:        15306 ave       15306 max       15306 min
+FullNghs:        10084 ave       10084 max       10084 min
 Histogram: 1 0 0 0 0 0 0 0 0 0
 
-Total # of neighbors = 15306
-Ave neighs/atom = 70.534562
+Total # of neighbors = 10084
+Ave neighs/atom = 46.470046
 Neighbor list builds = 0
 Dangerous builds = 0
 Setting up fire style minimization ...
@@ -91,90 +96,90 @@ Setting up fire style minimization ...
   Parameters for fire:
     dmax  delaystep dtgrow dtshrink alpha0 alphashrink tmax tmin   integrator   halfstepback   abcfire  
      0.1     20      1.1     0.5     0.25     0.99      10  0.02 eulerimplicit      yes          no     
-Per MPI rank memory allocation (min/avg/max) = 7.631 | 7.631 | 7.631 Mbytes
+Per MPI rank memory allocation (min/avg/max) = 5.136 | 5.136 | 5.136 Mbytes
    Step          Temp          E_pair         E_mol          TotEng         Press     
-         0   0             -1170.4445      0             -1170.4445      499.38608    
-        73   0.081170386   -1170.6604      0             -1170.6581      28.897029    
-Loop time of 20.1874 on 1 procs for 73 steps with 217 atoms
+         0   0             -1174.2133      0             -1174.2133     -408.05599    
+        39   0.3592882     -1174.2817      0             -1174.2717     -445.5458     
+Loop time of 3.37756 on 1 procs for 39 steps with 217 atoms
 
-57.6% CPU use with 1 MPI tasks x 1 OpenMP threads
+46.7% CPU use with 1 MPI tasks x 1 OpenMP threads
 
 Minimization stats:
   Stopping criterion = energy tolerance
   Energy initial, next-to-last, final = 
-     -1170.44452189874  -1170.66016775744  -1170.66037228739
-  Force two-norm initial, final = 1.3604287 0.020303768
-  Force max component initial, final = 0.76047263 0.0078126992
+     -1174.21327149181  -1174.28130667039   -1174.2817454677
+  Force two-norm initial, final = 1.2167035 0.11903564
+  Force max component initial, final = 0.25847547 0.025882527
   Final line search alpha, max atom move = 0 0
-  Iterations, force evaluations = 73 75
+  Iterations, force evaluations = 39 40
 
 MPI task timing breakdown:
 Section |  min time  |  avg time  |  max time  |%varavg| %total
 ---------------------------------------------------------------
-Pair    | 11.113     | 11.113     | 11.113     |   0.0 | 55.05
+Pair    | 2.782      | 2.782      | 2.782      |   0.0 | 82.37
 Neigh   | 0          | 0          | 0          |   0.0 |  0.00
-Comm    | 0.0019102  | 0.0019102  | 0.0019102  |   0.0 |  0.01
+Comm    | 0.00099059 | 0.00099059 | 0.00099059 |   0.0 |  0.03
 Output  | 0          | 0          | 0          |   0.0 |  0.00
-Modify  | 7.2474     | 7.2474     | 7.2474     |   0.0 | 35.90
-Other   |            | 1.825      |            |       |  9.04
+Modify  | 0.37393    | 0.37393    | 0.37393    |   0.0 | 11.07
+Other   |            | 0.2206     |            |       |  6.53
 
 Nlocal:            217 ave         217 max         217 min
 Histogram: 1 0 0 0 0 0 0 0 0 0
-Nghost:           1313 ave        1313 max        1313 min
+Nghost:           1317 ave        1317 max        1317 min
 Histogram: 1 0 0 0 0 0 0 0 0 0
-Neighs:           7648 ave        7648 max        7648 min
+Neighs:           7637 ave        7637 max        7637 min
 Histogram: 1 0 0 0 0 0 0 0 0 0
-FullNghs:        15296 ave       15296 max       15296 min
+FullNghs:        10050 ave       10050 max       10050 min
 Histogram: 1 0 0 0 0 0 0 0 0 0
 
-Total # of neighbors = 15296
-Ave neighs/atom = 70.488479
+Total # of neighbors = 10050
+Ave neighs/atom = 46.313364
 Neighbor list builds = 0
 Dangerous builds = 0
 Setting up fire style minimization ...
   Unit style    : metal
-  Current step  : 73
+  Current step  : 39
   Parameters for fire:
     dmax  delaystep dtgrow dtshrink alpha0 alphashrink tmax tmin   integrator   halfstepback   abcfire  
      0.1     20      1.1     0.5     0.25     0.99      10  0.02 eulerimplicit      yes          no     
-Per MPI rank memory allocation (min/avg/max) = 9.649 | 9.649 | 9.649 Mbytes
+Per MPI rank memory allocation (min/avg/max) = 6.395 | 6.395 | 6.395 Mbytes
    Step          Temp          E_pair         E_mol          TotEng         Press     
-        73   0             -1170.6604      0             -1170.6604      28.351136    
-        95   0.0014892179  -1170.6604      0             -1170.6604      28.67289     
-Loop time of 6.24491 on 1 procs for 22 steps with 217 atoms
+        39   0             -1174.2817      0             -1174.2817     -447.96661    
+        61   0.026518507   -1174.2826      0             -1174.2819     -448.10676    
+Loop time of 1.82487 on 1 procs for 22 steps with 217 atoms
 
-54.9% CPU use with 1 MPI tasks x 1 OpenMP threads
+58.5% CPU use with 1 MPI tasks x 1 OpenMP threads
 
 Minimization stats:
   Stopping criterion = energy tolerance
   Energy initial, next-to-last, final = 
-     -1170.66037228739  -1170.66042468774  -1170.66043038098
-  Force two-norm initial, final = 0.020303768 0.020213457
-  Force max component initial, final = 0.0078126992 0.0080444817
+      -1174.2817454677  -1174.28254028989  -1174.28261816331
+  Force two-norm initial, final = 0.11903564 0.10455887
+  Force max component initial, final = 0.025882527 0.022193434
   Final line search alpha, max atom move = 0 0
   Iterations, force evaluations = 22 23
 
 MPI task timing breakdown:
 Section |  min time  |  avg time  |  max time  |%varavg| %total
 ---------------------------------------------------------------
-Pair    | 4.9945     | 4.9945     | 4.9945     |   0.0 | 79.98
+Pair    | 1.1897     | 1.1897     | 1.1897     |   0.0 | 65.19
 Neigh   | 0          | 0          | 0          |   0.0 |  0.00
-Comm    | 0.00051559 | 0.00051559 | 0.00051559 |   0.0 |  0.01
+Comm    | 0.00061556 | 0.00061556 | 0.00061556 |   0.0 |  0.03
 Output  | 0          | 0          | 0          |   0.0 |  0.00
-Modify  | 0.88644    | 0.88644    | 0.88644    |   0.0 | 14.19
-Other   |            | 0.3634     |            |       |  5.82
+Modify  | 0.509      | 0.509      | 0.509      |   0.0 | 27.89
+Other   |            | 0.1256     |            |       |  6.88
 
 Nlocal:            217 ave         217 max         217 min
 Histogram: 1 0 0 0 0 0 0 0 0 0
-Nghost:           1313 ave        1313 max        1313 min
+Nghost:           1317 ave        1317 max        1317 min
 Histogram: 1 0 0 0 0 0 0 0 0 0
-Neighs:           7654 ave        7654 max        7654 min
+Neighs:           7638 ave        7638 max        7638 min
 Histogram: 1 0 0 0 0 0 0 0 0 0
-FullNghs:        15308 ave       15308 max       15308 min
+FullNghs:        10052 ave       10052 max       10052 min
 Histogram: 1 0 0 0 0 0 0 0 0 0
 
-Total # of neighbors = 15308
-Ave neighs/atom = 70.543779
+Total # of neighbors = 10052
+Ave neighs/atom = 46.322581
 Neighbor list builds = 0
 Dangerous builds = 0
-Total wall time: 0:00:32
+Total wall time: 0:00:11

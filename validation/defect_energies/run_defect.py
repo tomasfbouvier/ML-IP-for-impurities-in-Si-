@@ -45,5 +45,5 @@ def calculate_formation_energies(impurity):
     return formation_energies
 
 
-for impurity in ["Sb"]:
+for impurity in ["P", "Sb", "Bi"]:
     print(impurity, calculate_formation_energies(impurity))

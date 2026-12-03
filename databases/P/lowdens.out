@@ -1,0 +1,683 @@
+0     M=0 start=[np.float64(0.0)] E=nan converged=False
+0     M=2 start=[np.float64(2.0)] E=nan converged=False
+0     # no converged spin state
+1     M=1 start=[np.float64(1.0)] E=nan converged=False
+1     M=3 start=[np.float64(3.0)] E=nan converged=False
+1     # no converged spin state
+2     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+2     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+2     M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+2     M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+2     # no converged spin state
+3     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+3     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+3     M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+3     M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+3     # no converged spin state
+4     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+4     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+4     M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+4     M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+4     # no converged spin state
+5     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+5     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+5     M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+5     M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+5     # no converged spin state
+6     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+6     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+6     M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+6     M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+6     # no converged spin state
+7     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+7     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+7     M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+7     M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+7     # no converged spin state
+8     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+8     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+8     M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+8     M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+8     # no converged spin state
+9     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+9     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+9     M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+9     M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+9     # no converged spin state
+10    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+10    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+10    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+10    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+10    # no converged spin state
+11    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+11    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+11    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+11    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+11    # no converged spin state
+12    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+12    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+12    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+12    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+12    # no converged spin state
+13    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+13    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+13    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+13    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+13    # no converged spin state
+14    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+14    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+14    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+14    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+14    # no converged spin state
+15    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+15    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+15    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+15    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+15    # no converged spin state
+16    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+16    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+16    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+16    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+16    # no converged spin state
+17    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+17    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+17    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+17    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+17    # no converged spin state
+18    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+18    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+18    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+18    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+18    # no converged spin state
+19    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+19    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+19    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+19    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+19    # no converged spin state
+20    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+20    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+20    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+20    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+20    # no converged spin state
+21    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+21    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+21    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+21    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+21    # no converged spin state
+22    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+22    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+22    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+22    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+22    # no converged spin state
+23    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+23    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+23    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+23    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+23    # no converged spin state
+24    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+24    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+24    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+24    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+24    # no converged spin state
+25    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+25    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+25    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+25    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+25    # no converged spin state
+26    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+26    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+26    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+26    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+26    # no converged spin state
+27    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+27    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+27    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+27    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+27    # no converged spin state
+28    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+28    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+28    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+28    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+28    # no converged spin state
+29    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+29    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+29    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+29    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+29    # no converged spin state
+30    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+30    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+30    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+30    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+30    # no converged spin state
+31    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+31    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+31    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+31    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+31    # no converged spin state
+32    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+32    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+32    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+32    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+32    # no converged spin state
+33    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+33    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+33    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+33    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+33    # no converged spin state
+34    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+34    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+34    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+34    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+34    # no converged spin state
+35    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=nan converged=False
+35    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=nan converged=False
+35    M=4 start=[np.float64(3.0), np.float64(1.0)] E=nan converged=False
+35    M=6 start=[np.float64(3.0), np.float64(3.0)] E=nan converged=False
+35    # no converged spin state
+36    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+36    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+36    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+36    # no converged spin state
+37    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+37    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+37    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+37    # no converged spin state
+38    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+38    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+38    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+38    # no converged spin state
+39    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+39    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+39    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+39    # no converged spin state
+40    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+40    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+40    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+40    # no converged spin state
+41    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+41    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+41    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+41    # no converged spin state
+42    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+42    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+42    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+42    # no converged spin state
+43    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+43    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+43    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+43    # no converged spin state
+44    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+44    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+44    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+44    # no converged spin state
+45    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+45    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+45    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+45    # no converged spin state
+46    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+46    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+46    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+46    # no converged spin state
+47    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+47    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+47    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+47    # no converged spin state
+48    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+48    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+48    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+48    # no converged spin state
+49    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+49    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+49    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+49    # no converged spin state
+50    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+50    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+50    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+50    # no converged spin state
+51    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+51    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+51    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+51    # no converged spin state
+52    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+52    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+52    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+52    # no converged spin state
+53    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+53    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+53    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+53    # no converged spin state
+54    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+54    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+54    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+54    # no converged spin state
+55    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+55    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+55    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+55    # no converged spin state
+56    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+56    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+56    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+56    # no converged spin state
+57    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+57    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+57    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+57    # no converged spin state
+58    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+58    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+58    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+58    # no converged spin state
+59    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+59    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+59    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+59    # no converged spin state
+60    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+60    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+60    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+60    # no converged spin state
+61    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+61    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+61    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+61    # no converged spin state
+62    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+62    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+62    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+62    # no converged spin state
+63    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+63    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+63    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+63    # no converged spin state
+64    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+64    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+64    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+64    # no converged spin state
+65    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+65    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+65    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+65    # no converged spin state
+66    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+66    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+66    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+66    # no converged spin state
+67    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+67    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+67    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+67    # no converged spin state
+68    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+68    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+68    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+68    # no converged spin state
+69    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+69    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+69    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+69    # no converged spin state
+70    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+70    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+70    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+70    # no converged spin state
+71    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+71    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+71    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+71    # no converged spin state
+72    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+72    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+72    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+72    # no converged spin state
+73    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+73    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+73    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+73    # no converged spin state
+74    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+74    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+74    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+74    # no converged spin state
+75    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+75    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+75    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+75    # no converged spin state
+76    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=nan converged=False
+76    M=3 start=[np.float64(0.0), np.float64(3.0)] E=nan converged=False
+76    M=5 start=[np.float64(2.0), np.float64(3.0)] E=nan converged=False
+76    # no converged spin state
+0     M=0 start=[np.float64(0.0)] E=-0.05638802 converged=True
+0     M=2 start=[np.float64(2.0)] E=-0.82969808 converged=True
+0     BEST M=2 E=-0.82969808 db_index=0
+0     M=0 start=[np.float64(0.0)] E=-0.05638802 converged=True
+0     M=2 start=[np.float64(2.0)] E=-0.82969808 converged=True
+0     BEST M=2 E=-0.82969808 db_index=0
+1     M=1 start=[np.float64(1.0)] E=-0.26313175 converged=True
+1     M=3 start=[np.float64(3.0)] E=-1.88720896 converged=True
+1     BEST M=3 E=-1.88720896 db_index=451
+2     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-9.0473539 converged=True
+2     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-6.25960409 converged=True
+2     M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.55416955 converged=True
+2     M=6 start=[np.float64(3.0), np.float64(3.0)] E=2.55086343 converged=True
+2     BEST M=0 E=-9.0473539 db_index=572
+3     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-8.99977017 converged=True
+3     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-6.48399869 converged=True
+3     M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.07255442 converged=True
+3     M=6 start=[np.float64(3.0), np.float64(3.0)] E=1.79599597 converged=True
+3     BEST M=0 E=-8.99977017 db_index=573
+4     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-8.87036927 converged=True
+4     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-6.60983969 converged=True
+4     M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.47324621 converged=True
+4     M=6 start=[np.float64(3.0), np.float64(3.0)] E=1.14184885 converged=True
+4     BEST M=0 E=-8.87036927 db_index=574
+5     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-8.67871468 converged=True
+5     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-6.65727442 converged=True
+5     M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.77721435 converged=True
+5     M=6 start=[np.float64(3.0), np.float64(3.0)] E=0.57132497 converged=True
+5     BEST M=0 E=-8.67871468 db_index=575
+6     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-8.44056806 converged=True
+6     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-6.64267457 converged=True
+6     M=4 start=[np.float64(3.0), np.float64(1.0)] E=-5.00167437 converged=True
+6     M=6 start=[np.float64(3.0), np.float64(3.0)] E=0.07108252 converged=True
+6     BEST M=0 E=-8.44056806 db_index=576
+7     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-8.16861421 converged=True
+7     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-6.57936941 converged=True
+7     M=4 start=[np.float64(3.0), np.float64(1.0)] E=-5.16081319 converged=True
+7     M=6 start=[np.float64(3.0), np.float64(3.0)] E=-0.36943223 converged=True
+7     BEST M=0 E=-8.16861421 db_index=577
+8     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-7.87304074 converged=True
+8     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-6.47821307 converged=True
+8     M=4 start=[np.float64(3.0), np.float64(1.0)] E=-5.26635487 converged=True
+8     M=6 start=[np.float64(3.0), np.float64(3.0)] E=-0.7586928 converged=True
+8     BEST M=0 E=-7.87304074 db_index=578
+9     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-7.56325328 converged=True
+9     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-5.96611986 converged=True
+9     M=4 start=[np.float64(3.0), np.float64(1.0)] E=-5.32799572 converged=True
+9     M=6 start=[np.float64(3.0), np.float64(3.0)] E=-1.10355768 converged=True
+9     BEST M=0 E=-7.56325328 db_index=579
+10    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-7.26403088 converged=True
+10    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-5.81482598 converged=True
+10    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-5.35378234 converged=True
+10    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-1.40969215 converged=True
+10    BEST M=0 E=-7.26403088 db_index=580
+11    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-6.98251909 converged=True
+11    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-5.64743839 converged=True
+11    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-5.3503826 converged=True
+11    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-1.68180026 converged=True
+11    BEST M=0 E=-6.98251909 db_index=581
+12    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-6.7182586 converged=True
+12    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-5.46870152 converged=True
+12    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-5.32335795 converged=True
+12    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-1.9238765 converged=True
+12    BEST M=0 E=-6.7182586 db_index=582
+13    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-6.47053152 converged=True
+13    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-5.28243816 converged=True
+13    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-5.27733293 converged=True
+13    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-2.13930574 converged=True
+13    BEST M=0 E=-6.47053152 db_index=583
+14    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-6.23871446 converged=True
+14    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-5.09172712 converged=True
+14    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-5.21618825 converged=True
+14    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-2.33103143 converged=True
+14    BEST M=0 E=-6.23871446 db_index=584
+15    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-6.02186145 converged=True
+15    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-4.85225979 converged=False
+15    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-5.14315974 converged=True
+15    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-2.50160574 converged=True
+15    BEST M=0 E=-6.02186145 db_index=585
+16    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-5.81924168 converged=True
+16    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-5.19014517 converged=True
+16    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-5.06097042 converged=True
+16    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-2.65328113 converged=True
+16    BEST M=0 E=-5.81924168 db_index=586
+17    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-5.63012603 converged=True
+17    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-5.03747833 converged=True
+17    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.97189017 converged=True
+17    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-2.78804277 converged=True
+17    BEST M=0 E=-5.63012603 db_index=587
+18    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-5.45387772 converged=True
+18    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-4.33241585 converged=True
+18    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.87782288 converged=True
+18    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-2.90766171 converged=True
+18    BEST M=0 E=-5.45387772 db_index=588
+19    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-5.28995607 converged=True
+19    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-4.159996 converged=True
+19    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.78035613 converged=True
+19    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-3.01372297 converged=True
+19    BEST M=0 E=-5.28995607 db_index=589
+20    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-5.13792503 converged=True
+20    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.99784388 converged=True
+20    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.68081225 converged=True
+20    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-3.10764462 converged=True
+20    BEST M=0 E=-5.13792503 db_index=590
+21    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.99744557 converged=True
+21    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.84559251 converged=True
+21    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.58029691 converged=True
+21    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-3.19071235 converged=True
+21    BEST M=0 E=-4.99744557 db_index=591
+22    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.86823074 converged=True
+22    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.70294363 converged=True
+22    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.47971765 converged=True
+22    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-3.26407661 converged=True
+22    BEST M=0 E=-4.86823074 db_index=592
+23    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.75001622 converged=True
+23    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.56979687 converged=True
+23    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.37983338 converged=True
+23    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-3.32879058 converged=True
+23    BEST M=0 E=-4.75001622 db_index=593
+24    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.64247751 converged=True
+24    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.44632751 converged=True
+24    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.28125183 converged=True
+24    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-3.38578984 converged=True
+24    BEST M=0 E=-4.64247751 db_index=594
+25    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.54521375 converged=True
+25    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.3326275 converged=True
+25    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.18447822 converged=True
+25    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-3.43593406 converged=True
+25    BEST M=0 E=-4.54521375 db_index=595
+26    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.45769926 converged=True
+26    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.22883972 converged=True
+26    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.08990131 converged=True
+26    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-3.47998354 converged=True
+26    BEST M=0 E=-4.45769926 db_index=596
+27    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.37932296 converged=True
+27    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.1350899 converged=True
+27    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.99784274 converged=True
+27    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-3.51863575 converged=True
+27    BEST M=0 E=-4.37932296 db_index=597
+28    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.3093915 converged=True
+28    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.05093391 converged=True
+28    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.90850961 converged=True
+28    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-3.55250458 converged=True
+28    BEST M=0 E=-4.3093915 db_index=598
+29    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.24718974 converged=True
+29    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-2.97588166 converged=True
+29    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.8222586 converged=True
+29    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-3.58215064 converged=True
+29    BEST M=0 E=-4.24718974 db_index=599
+30    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.19199366 converged=True
+30    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-2.90923287 converged=True
+30    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.74391019 converged=True
+30    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-3.60806855 converged=True
+30    BEST M=0 E=-4.19199366 db_index=600
+31    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.14310638 converged=True
+31    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-2.85022398 converged=True
+31    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.67515178 converged=True
+31    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-3.63070279 converged=True
+31    BEST M=0 E=-4.14310638 db_index=601
+32    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-3.96148002 converged=True
+32    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-2.63179825 converged=True
+32    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.42361796 converged=True
+32    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-3.71148456 converged=True
+32    BEST M=0 E=-3.96148002 db_index=602
+33    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-3.89370365 converged=True
+33    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-2.55075042 converged=True
+33    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.3308405 converged=True
+33    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-3.73956012 converged=True
+33    BEST M=0 E=-3.89370365 db_index=603
+34    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-3.81392818 converged=True
+34    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-2.45606902 converged=True
+34    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.22192462 converged=True
+34    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-3.76906002 converged=True
+34    BEST M=0 E=-3.81392818 db_index=604
+35    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-3.78784464 converged=True
+35    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-2.42518693 converged=True
+35    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.18614854 converged=True
+35    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-3.77597954 converged=True
+35    BEST M=0 E=-3.78784464 db_index=605
+36    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=108.66899524 converged=True
+36    M=3 start=[np.float64(0.0), np.float64(3.0)] E=115.36547992 converged=True
+36    M=5 start=[np.float64(2.0), np.float64(3.0)] E=124.57369906 converged=True
+36    BEST M=1 E=108.66899524 db_index=606
+37    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=90.44608263 converged=True
+37    M=3 start=[np.float64(0.0), np.float64(3.0)] E=97.07303522 converged=True
+37    M=5 start=[np.float64(2.0), np.float64(3.0)] E=106.92707761 converged=True
+37    BEST M=1 E=90.44608263 db_index=607
+38    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=75.05795664 converged=True
+38    M=3 start=[np.float64(0.0), np.float64(3.0)] E=81.58542062 converged=True
+38    M=5 start=[np.float64(2.0), np.float64(3.0)] E=91.73689755 converged=True
+38    BEST M=1 E=75.05795664 db_index=608
+39    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=61.89808889 converged=True
+39    M=3 start=[np.float64(0.0), np.float64(3.0)] E=68.32249438 converged=True
+39    M=5 start=[np.float64(2.0), np.float64(3.0)] E=78.01692187 converged=True
+39    BEST M=1 E=61.89808889 db_index=609
+40    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=50.47481698 converged=True
+40    M=3 start=[np.float64(0.0), np.float64(3.0)] E=56.79904869 converged=True
+40    M=5 start=[np.float64(2.0), np.float64(3.0)] E=65.85804532 converged=True
+40    BEST M=1 E=50.47481698 db_index=610
+41    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=40.46348742 converged=True
+41    M=3 start=[np.float64(0.0), np.float64(3.0)] E=46.69825001 converged=True
+41    M=5 start=[np.float64(2.0), np.float64(3.0)] E=55.04603494 converged=True
+41    BEST M=1 E=40.46348742 db_index=611
+42    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=31.71830261 converged=True
+42    M=3 start=[np.float64(0.0), np.float64(3.0)] E=37.88186764 converged=True
+42    M=5 start=[np.float64(2.0), np.float64(3.0)] E=45.53163768 converged=True
+42    BEST M=1 E=31.71830261 db_index=612
+43    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=24.19608681 converged=True
+43    M=3 start=[np.float64(0.0), np.float64(3.0)] E=30.30905416 converged=True
+43    M=5 start=[np.float64(2.0), np.float64(3.0)] E=37.32294337 converged=True
+43    BEST M=1 E=24.19608681 db_index=613
+44    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=17.85067404 converged=True
+44    M=3 start=[np.float64(0.0), np.float64(3.0)] E=23.93081954 converged=True
+44    M=5 start=[np.float64(2.0), np.float64(3.0)] E=30.37886821 converged=True
+44    BEST M=1 E=17.85067404 db_index=614
+45    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=12.58905538 converged=True
+45    M=3 start=[np.float64(0.0), np.float64(3.0)] E=18.64932484 converged=True
+45    M=5 start=[np.float64(2.0), np.float64(3.0)] E=24.59217016 converged=True
+45    BEST M=1 E=12.58905538 db_index=615
+46    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=8.28344232 converged=True
+46    M=3 start=[np.float64(0.0), np.float64(3.0)] E=14.33263712 converged=True
+46    M=5 start=[np.float64(2.0), np.float64(3.0)] E=19.81853999 converged=True
+46    BEST M=1 E=8.28344232 db_index=616
+47    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=4.79558832 converged=True
+47    M=3 start=[np.float64(0.0), np.float64(3.0)] E=10.32534223 converged=True
+47    M=5 start=[np.float64(2.0), np.float64(3.0)] E=15.90618441 converged=True
+47    BEST M=1 E=4.79558832 db_index=617
+48    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=1.99386932 converged=True
+48    M=3 start=[np.float64(0.0), np.float64(3.0)] E=7.14162855 converged=True
+48    M=5 start=[np.float64(2.0), np.float64(3.0)] E=12.71349814 converged=True
+48    BEST M=1 E=1.99386932 db_index=618
+49    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-0.23842695 converged=True
+49    M=3 start=[np.float64(0.0), np.float64(3.0)] E=4.55437737 converged=True
+49    M=5 start=[np.float64(2.0), np.float64(3.0)] E=9.62851179 converged=True
+49    BEST M=1 E=-0.23842695 db_index=619
+50    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-4.94175217 converged=True
+50    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-1.25775209 converged=True
+50    M=5 start=[np.float64(2.0), np.float64(3.0)] E=2.57946351 converged=True
+50    BEST M=1 E=-4.94175217 db_index=620
+51    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-6.28859419 converged=True
+51    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-3.2797743 converged=True
+51    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-0.17440974 converged=True
+51    BEST M=1 E=-6.28859419 db_index=621
+52    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-6.68751242 converged=True
+52    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-4.26352457 converged=True
+52    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-1.77220078 converged=True
+52    BEST M=1 E=-6.68751242 db_index=622
+53    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-6.65909325 converged=True
+53    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-4.46658548 converged=True
+53    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.65756609 converged=True
+53    BEST M=1 E=-6.65909325 db_index=623
+54    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-6.48501712 converged=True
+54    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-4.78855661 converged=True
+54    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-3.10973299 converged=True
+54    BEST M=1 E=-6.48501712 db_index=624
+55    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-6.11715686 converged=True
+55    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-4.86181805 converged=True
+55    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-3.30525037 converged=True
+55    BEST M=1 E=-6.11715686 db_index=625
+56    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-5.66230665 converged=True
+56    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-4.77732225 converged=True
+56    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-3.35553811 converged=True
+56    BEST M=1 E=-5.66230665 db_index=626
+57    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-5.197667 converged=True
+57    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-4.60194257 converged=True
+57    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-3.32984191 converged=True
+57    BEST M=1 E=-5.197667 db_index=627
+58    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-4.7718565 converged=True
+58    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-4.37848838 converged=True
+58    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-3.26959569 converged=True
+58    BEST M=1 E=-4.7718565 db_index=628
+59    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-4.39702911 converged=True
+59    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-4.1334248 converged=True
+59    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-3.19794368 converged=True
+59    BEST M=1 E=-4.39702911 db_index=629
+60    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-4.07188249 converged=True
+60    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-3.88419649 converged=True
+60    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-3.1266946 converged=True
+60    BEST M=1 E=-4.07188249 db_index=630
+61    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-3.79402799 converged=True
+61    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-3.64206342 converged=True
+61    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-3.0612495 converged=True
+61    BEST M=1 E=-3.79402799 db_index=631
+62    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-3.56228298 converged=True
+62    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-3.41506069 converged=True
+62    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-3.00369844 converged=True
+62    BEST M=1 E=-3.56228298 db_index=632
+63    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-3.37481935 converged=True
+63    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-3.21143942 converged=True
+63    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.95453901 converged=True
+63    BEST M=1 E=-3.37481935 db_index=633
+64    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-3.22693187 converged=True
+64    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-3.0410969 converged=True
+64    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.91349722 converged=True
+64    BEST M=1 E=-3.22693187 db_index=634
+65    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-3.11185162 converged=True
+65    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.90632484 converged=True
+65    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.87991421 converged=True
+65    BEST M=1 E=-3.11185162 db_index=635
+66    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-3.11185162 converged=True
+66    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.90632521 converged=True
+66    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.87991421 converged=True
+66    BEST M=1 E=-3.11185162 db_index=636
+67    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-3.02252393 converged=True
+67    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.80367163 converged=True
+67    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.8528441 converged=True
+67    BEST M=1 E=-3.02252393 db_index=637
+68    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.95381126 converged=True
+68    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.7244454 converged=True
+68    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.83161376 converged=True
+68    BEST M=1 E=-2.95381126 db_index=638
+69    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.90045649 converged=True
+69    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.6635077 converged=True
+69    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.81498907 converged=True
+69    BEST M=1 E=-2.90045649 db_index=639
+70    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.85883365 converged=True
+70    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.61642943 converged=True
+70    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.80115225 converged=True
+70    BEST M=1 E=-2.85883365 db_index=640
+71    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.82691193 converged=True
+71    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.57990001 converged=True
+71    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.79232263 converged=True
+71    BEST M=1 E=-2.82691193 db_index=641
+72    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.80193849 converged=True
+72    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.5514524 converged=True
+72    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.78479438 converged=True
+72    BEST M=1 E=-2.80193849 db_index=642
+73    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.78250303 converged=True
+73    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.52923787 converged=True
+73    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.77875159 converged=True
+73    BEST M=1 E=-2.78250303 db_index=643
+74    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.76747588 converged=True
+74    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.51186201 converged=True
+74    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.77463702 converged=True
+74    BEST M=5 E=-2.77463702 db_index=644
+75    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.75579771 converged=True
+75    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.49825902 converged=True
+75    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.77118458 converged=True
+75    BEST M=5 E=-2.77118458 db_index=645
+76    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.75654271 converged=True
+76    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.49913809 converged=True
+76    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.77140836 converged=True
+76    BEST M=5 E=-2.77140836 db_index=646

@@ -1,0 +1,126 @@
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=isolated_atom db_index=0 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=606 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=607 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=608 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=609 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=610 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=611 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=612 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=613 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=614 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=615 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=616 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=617 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=618 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=619 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=620 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=621 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=622 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=623 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=624 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=625 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=626 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=627 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=628 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=629 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=630 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=631 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=632 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=633 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=634 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=635 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=636 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=637 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=638 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=639 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=640 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=641 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=642 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=643 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=644 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=645 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000
+1
+Lattice="20.0 0.0 0.0 0.0 20.0 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3 config_type=Sb_Si_dimer db_index=646 pbc="T T T"
+Si      10.00000000      10.00000000      10.00000000

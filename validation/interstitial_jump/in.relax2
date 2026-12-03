@@ -4,10 +4,7 @@ boundary	p p p
 
 read_data  ${input}	
 
-pair_style hybrid/overlay eam/fs tabgap nep
-pair_coeff * * eam/fs ../../${X}/${X}-Si.eam.fs Si ${X} 
-pair_coeff * * tabgap ../../${X}/${X}-Si.tabgap Si ${X} no yes 
-pair_coeff * * nep nep.txt Si NULL 
+include potential.mod
 
 
 timestep 0.001

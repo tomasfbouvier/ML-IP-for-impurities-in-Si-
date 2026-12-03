@@ -1,0 +1,71 @@
+log		        lammpsrelax.log
+
+units 		    metal
+boundary	    p p p
+
+read_data	    start.lammps
+
+labelmap atom 1 Si 
+
+timestep 0.001
+
+mass 1 28.0855
+
+pair_style nep 
+pair_coeff * * nep_12_11g_final.txt
+
+
+
+#pair_style tersoff/zbl
+#pair_coeff * * Si.tersoff.zbl Si
+
+#pair_style sw
+#pair_coeff * * Si.sw Si
+
+compute          ep all pe/atom
+#compute         ek all ke/atom
+#dump            mydump all custom 30 dump.relax id type x y z vx vy vz c_ep  
+
+#region          interior block 0.0 INF 0.0 INF 0.0 2.5 side out
+#region          border block 0.0 INF 0.0 INF 0.0 2.5
+
+#group           border_atoms region border
+#group           interior_atoms region interior
+
+min_style 	cg
+min_modify dmax 0.001
+
+#fix 1 all box/relax iso 0.0 vmax 0.01
+minimize 1.0e-6 1.0e-7 100000 1000000
+
+velocity        all create 300.0 19678883 rot yes dist gaussian
+
+#velocity        border_atoms set 0.0 0.0 0.0
+#fix             freeze border_atoms setforce 0.0 0.0 0.0
+
+thermo 10
+thermo_modify	line one flush yes format 1 "ec %8lu" format float "%20.10g" lost warn
+
+
+fix 2 all nvt temp 300 300 $(100.0*dt)
+
+run 30000
+unfix 2
+write_data Sirelaxed2.data
+
+fix 2 all npt temp 300 300 $(100.0*dt) iso 0.0 0.0 $(1000.0*dt)
+
+run 30000
+
+unfix 2
+write_data Sirelaxed2.data
+
+fix 2 all npt temp 300 300 $(100.0*dt) iso 0.0 0.0 $(3000.0*dt)
+
+run 30000
+
+#fix 1 interior_atoms nvt temp 300.0 300.0 $(100.0*dt)
+#fix 1 interior_atoms temp/berendsen 300.0 300.0 $(100.0*dt)
+#fix 2 interior_atoms nve
+write_data Sirelaxed2.data
+

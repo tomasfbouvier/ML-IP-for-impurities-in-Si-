@@ -1,0 +1,14 @@
+# NOTE: output folder out_vasp already exists, some output may be overwritten
+0      -348.67566148        0.0                  0.0                  # force=True stress=True config=P_int_HT
+1      -348.63448561        0.0                  0.0                  # force=True stress=True config=P_int_HT
+2      -348.58349117        0.0                  0.0                  # force=True stress=True config=P_int_HT
+3      -348.53575517        0.0                  0.0                  # force=True stress=True config=P_int_HT
+4      -348.48102331        0.0                  0.0                  # force=True stress=True config=P_int_HT
+5      -348.39912968        0.0                  0.0                  # force=True stress=True config=P_int_HT
+6      -345.90459697        0.0                  0.0                  # force=True stress=True config=P_int_HT
+7      -345.02082803        0.0                  0.0                  # force=True stress=True config=P_int_HT
+8      -345.71463732        0.0                  0.0                  # force=True stress=True config=P_int_HT
+9      -345.75992023        0.0                  0.0                  # force=True stress=True config=P_int_HT
+10     -346.60736776        0.0                  0.0                  # force=True stress=True config=P_int_HT
+11     -346.04806547        0.0                  0.0                  # force=True stress=True config=P_int_HT
+# reached end of file db_HT_input.xyz for index 12

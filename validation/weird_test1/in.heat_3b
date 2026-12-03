@@ -6,7 +6,7 @@ read_data  ${input}
 
 pair_style hybrid/overlay tabgap nep
 pair_coeff * * tabgap Bi-Si.tabgap Si Bi 
-pair_coeff * * nep nep.txt Si NULL 
+pair_coeff * * nep ../../Si/nep.txt Si NULL 
 
 
 #min_style fire

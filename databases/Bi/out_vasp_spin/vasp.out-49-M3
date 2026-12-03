@@ -1,0 +1,66 @@
+ running   64 mpi-ranks, with    1 threads/rank, on    1 nodes
+ distrk:  each k-point on   64 cores,    1 groups
+ distr:  one band on   64 cores,    1 groups
+ vasp.6.6.1 17Jul2026 (build Aug 31 2026 16:55:33) complex                       
+ POSCAR found type information on POSCAR SiBi
+ POSCAR found :  2 types and       2 ions
+ Reading from existing POTCAR
+ scaLAPACK will be used
+ Reading from existing POTCAR
+ WARNING: PSMAXN for non-local potential too small
+ LDA part: xc-table for (Slater+PW92), standard interpolation
+ -----------------------------------------------------------------------------
+|                                                                             |
+|           W    W    AA    RRRRR   N    N  II  N    N   GGGG   !!!           |
+|           W    W   A  A   R    R  NN   N  II  NN   N  G    G  !!!           |
+|           W    W  A    A  R    R  N N  N  II  N N  N  G       !!!           |
+|           W WW W  AAAAAA  RRRRR   N  N N  II  N  N N  G  GGG   !            |
+|           WW  WW  A    A  R   R   N   NN  II  N   NN  G    G                |
+|           W    W  A    A  R    R  N    N  II  N    N   GGGG   !!!           |
+|                                                                             |
+|     The distance between some ions is very small. Please check the          |
+|     nearest-neighbor list in the OUTCAR file.                               |
+|     I HOPE YOU KNOW WHAT YOU ARE DOING!                                     |
+|                                                                             |
+ -----------------------------------------------------------------------------
+
+ POSCAR, INCAR and KPOINTS ok, starting setup
+ FFT: planning ... GRIDC
+ FFT: planning ... GRID_SOFT
+ FFT: planning ... GRID
+ WAVECAR not read
+ WARNING: random wavefunctions but no delay for mixing, default for NELMDL
+ entering main loop
+       N       E                     dE             d eps       ncg     rms          rms(c)
+DAV:   1     0.768986060902E+02    0.76899E+02   -0.14662E+03    56   0.525E+02
+DAV:   2     0.409154219753E+02   -0.35983E+02   -0.35145E+02    44   0.608E+01
+DAV:   3     0.224965735873E+02   -0.18419E+02   -0.18376E+02    64   0.389E+01
+DAV:   4     0.208358243537E+02   -0.16607E+01   -0.16479E+01    70   0.153E+01
+DAV:   5     0.207967167485E+02   -0.39108E-01   -0.24518E-01    48   0.178E+00    0.145E+01
+RMM:   6     0.219376756177E+02    0.11410E+01   -0.15180E+00    44   0.612E+00    0.895E+00
+RMM:   7     0.220247129723E+02    0.87037E-01   -0.21017E+00    48   0.770E+00    0.381E+00
+RMM:   8     0.215941107285E+02   -0.43060E+00   -0.84275E-01    47   0.500E+00    0.149E+00
+RMM:   9     0.213873498967E+02   -0.20676E+00   -0.25996E-01    54   0.270E+00    0.118E+00
+RMM:  10     0.213141510612E+02   -0.73199E-01   -0.41767E-02    49   0.147E+00    0.795E-01
+RMM:  11     0.211669114217E+02   -0.14724E+00   -0.68853E-02    52   0.146E+00    0.307E-01
+RMM:  12     0.211061245603E+02   -0.60787E-01   -0.21403E-02    53   0.790E-01    0.135E-01
+RMM:  13     0.210767493801E+02   -0.29375E-01   -0.69846E-03    59   0.428E-01    0.124E-01
+RMM:  14     0.210537145329E+02   -0.23035E-01   -0.18421E-03    58   0.218E-01    0.616E-02
+RMM:  15     0.210309364620E+02   -0.22778E-01   -0.13887E-03    57   0.175E-01    0.341E-02
+RMM:  16     0.210233806153E+02   -0.75558E-02   -0.66658E-04    57   0.102E-01    0.228E-02
+RMM:  17     0.210122591510E+02   -0.11121E-01   -0.60929E-04    57   0.833E-02    0.168E-02
+RMM:  18     0.210043642777E+02   -0.78949E-02   -0.35078E-04    58   0.626E-02    0.133E-02
+RMM:  19     0.210008586713E+02   -0.35056E-02   -0.15790E-04    58   0.431E-02    0.698E-03
+RMM:  20     0.209980562295E+02   -0.28024E-02   -0.15277E-04    57   0.401E-02    0.588E-03
+RMM:  21     0.209976584426E+02   -0.39779E-03   -0.83664E-05    53   0.242E-02    0.329E-03
+RMM:  22     0.209973963276E+02   -0.26212E-03   -0.72767E-05    56   0.211E-02    0.227E-03
+RMM:  23     0.209973173081E+02   -0.79019E-04   -0.27410E-05    53   0.151E-02    0.246E-03
+RMM:  24     0.209972149781E+02   -0.10233E-03   -0.14079E-05    52   0.967E-03    0.191E-03
+RMM:  25     0.209971213316E+02   -0.93646E-04   -0.44430E-06    53   0.610E-03    0.916E-04
+RMM:  26     0.209970063337E+02   -0.11500E-03   -0.52117E-06    54   0.540E-03    0.740E-04
+RMM:  27     0.209969416249E+02   -0.64709E-04   -0.17918E-06    49   0.332E-03    0.348E-04
+RMM:  28     0.209969033980E+02   -0.38227E-04   -0.87972E-07    46   0.263E-03    0.311E-04
+RMM:  29     0.209969005481E+02   -0.28499E-05   -0.19741E-07    39   0.164E-03    0.165E-04
+RMM:  30     0.209968986119E+02   -0.19362E-05   -0.10987E-07    38   0.144E-03    0.889E-05
+RMM:  31     0.209968984372E+02   -0.17474E-06   -0.83599E-08    41   0.131E-03
+   1 F= 0.20996898E+02 E0= 0.20996898E+02  d E =-.442357E-11  mag=     3.0000

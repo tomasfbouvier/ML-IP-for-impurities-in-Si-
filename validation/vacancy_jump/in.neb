@@ -1,0 +1,40 @@
+atom_modify     map array sort 0 0.0
+units		metal
+boundary	p p p
+
+variable u uloop ${num_replicas}
+
+read_data ${initial}
+
+# pure Si (X=Si): only NEP, type 2 is also Si (eam/tabgap give zero for Si-Si)
+if "${X} == Si" then &
+  "pair_style nep" &
+  "pair_coeff * * ../../Si/nep.txt Si Si" &
+else &
+  "pair_style hybrid/overlay eam/fs tabgap nep" &
+  "pair_coeff * * eam/fs ../../${X}/${X}-Si.eam.fs Si ${X}" &
+  "pair_coeff * * tabgap ../../${X}/${X}-Si.tabgap Si ${X} no yes" &
+  "pair_coeff * * nep ../../Si/nep.txt Si NULL"
+
+
+variable nrep equal ${num_replicas}
+variable p    equal part
+variable last equal ${nrep}-1
+
+
+#if "${p} == 0" then  "fix hold all setforce 0.0 0.0 0.0" "velocity all set 0 0 0"
+#if "${p} == ${last}" then "fix hold all setforce 0.0 0.0 0.0" " velocity all set 0 0 0"
+
+fix 1 all neb 1
+
+run 0 
+
+dump            1 all custom 100 ${dump_file}.$u id type x y z #c_1[*]
+dump_modify     1 first no 
+
+min_style       fire 
+min_modify dmax 0.1
+
+# etol 0 (off), ftol 0.1 eV/A on MaxReplicaForce = 2-norm of the NEB force of a replica (all 3N components;
+# min_modify norm does not change it). 0.1 over 215 atoms ~ 0.004 eV/A per atom. Stage 1 plain, stage 2 climbing.
+neb 0.0 0.1 40000 40000 100 final ${final} #terse

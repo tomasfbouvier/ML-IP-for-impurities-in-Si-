@@ -68,7 +68,7 @@ if __name__ == '__main__':
 
     # INCAR and other parameters
     params = {'xc': 'pbe',            # PBE XC functional
-              'pp': 'potpaw_PBE.54',  # PP folder
+              'pp': 'potpaw_PBE.64',  # PP folder
               'setups': {'W': '_sv',  # choose PAW potential, use _sv or_pv semi-core!
                          'Cr': '_pv',
                          'V': '_sv',
@@ -84,10 +84,11 @@ if __name__ == '__main__':
               'sigma': 0.03,           # sigma (eV) for smearing
               'ediff': 1.00e-06,          # convergence energy difference for SC loop
               'nelmin': 2,            # minimum number of SCF iterations
-              'lasph': False,          # recommended for aspherical charge densities
-              'ncore': 64,            # parallelisation parameter, should
+              'lasph': True,          # recommended for aspherical charge densities
+              'ispin': 2,             # spin-polarised (initial moments set below, do_spinpol)
+              'ncore': 8,            # parallelisation parameter, should
                                       # be ~= number of cores per node (optimise!)
-              'kpar': 8,              # k-point parallelisation, total n_cores should
+              'kpar': 3,              # k-point parallelisation, total n_cores should
                                       # be divisible by kpar, kpar ~= number of nodes
               'prec': 'Accurate',     # recommended for accurate forces/phonons
               'lwave': False,         # whether to write WAVECAR or not
@@ -104,14 +105,14 @@ if __name__ == '__main__':
 
 
     ########################## (RE-)RUNNING INPUT ############################
-    xyz_in = 'train.xyz'   # input (multi-frame) xyz file
-    index = 471  # start from this frame (first frame = 0)
+    xyz_in = 'augmented.xyz'   # input (multi-frame) xyz file
+    index = 0  # start from this frame (first frame = 0)
     end_index = 1000  # stop after this frame (put >= N_frames to do entire file)
     # what to save in output .xyz (energies are always written)
     get_forces = True
     get_stress = True
     # do spin-polarized run?
-    do_spinpol = False
+    do_spinpol = True
     initial_magmoms = 4.0
     ##########################################################################
     ################## INPUT TO BE EDITED ENDS  ##############################

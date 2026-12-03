@@ -1,0 +1,343 @@
+1     M=1 start=[np.float64(1.0)] E=-0.21066506 converged=True
+1     M=3 start=[np.float64(3.0)] E=-1.43018547 converged=True
+1     BEST M=3 E=-1.43018547 db_index=451
+0     M=0 start=[np.float64(0.0)] E=-0.05638802 converged=True
+33    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-3.32775087 converged=True
+22    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-5.05723207 converged=True
+11    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-6.00465465 converged=True
+47    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=20.58160996 converged=True
+62    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-3.50391608 converged=True
+0     M=2 start=[np.float64(2.0)] E=-0.82969808 converged=True
+0     BEST M=2 E=-0.82969808 db_index=0
+33    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-2.37400127 converged=True
+22    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-4.15384735 converged=True
+62    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-3.35021514 converged=True
+11    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.78509147 converged=True
+1     M=1 start=[np.float64(1.0)] E=-0.21066506 converged=True
+33    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-2.98872097 converged=True
+22    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.06586956 converged=True
+62    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.75647511 converged=True
+62    BEST M=1 E=-3.50391608 db_index=632
+11    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-2.20140082 converged=True
+47    M=3 start=[np.float64(0.0), np.float64(3.0)] E=26.68673865 converged=False
+1     M=3 start=[np.float64(3.0)] E=-1.43018547 converged=True
+1     BEST M=3 E=-1.43018547 db_index=451
+33    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-2.71474566 converged=True
+33    BEST M=0 E=-3.32775087 db_index=603
+22    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-1.46296953 converged=True
+22    BEST M=0 E=-5.05723207 db_index=592
+63    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-3.26690862 converged=True
+11    M=6 start=[np.float64(3.0), np.float64(3.0)] E=2.42827276 converged=True
+11    BEST M=0 E=-6.00465465 db_index=581
+47    M=5 start=[np.float64(2.0), np.float64(3.0)] E=32.08467007 converged=True
+47    BEST M=1 E=20.58160996 db_index=617
+2     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=0.92028732 converged=True
+34    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-3.03616269 converged=True
+23    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.91695254 converged=True
+63    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-3.14307813 converged=True
+12    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-6.094802 converged=True
+48    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=15.84872671 converged=True
+34    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-2.02064093 converged=True
+2     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=3.5727909 converged=True
+23    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-4.04775906 converged=True
+63    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.68873731 converged=True
+63    BEST M=1 E=-3.26690862 db_index=633
+12    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-4.05116771 converged=True
+48    M=3 start=[np.float64(0.0), np.float64(3.0)] E=21.46645695 converged=True
+34    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-2.56155782 converged=True
+2     M=4 start=[np.float64(3.0), np.float64(1.0)] E=7.29021774 converged=True
+23    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.04872751 converged=True
+64    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-3.0641924 converged=True
+12    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-2.65097257 converged=True
+48    M=5 start=[np.float64(2.0), np.float64(3.0)] E=26.97305954 converged=True
+48    BEST M=1 E=15.84872671 db_index=618
+34    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-2.81857445 converged=True
+34    BEST M=0 E=-3.03616269 db_index=604
+2     M=6 start=[np.float64(3.0), np.float64(3.0)] E=13.6420203 converged=True
+2     BEST M=0 E=0.92028732 db_index=572
+23    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-1.62128356 converged=True
+23    BEST M=0 E=-4.91695254 db_index=593
+64    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.94447097 converged=True
+12    M=6 start=[np.float64(3.0), np.float64(3.0)] E=1.81176381 converged=True
+12    BEST M=0 E=-6.094802 db_index=582
+35    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-2.92396418 converged=True
+49    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=11.82854713 converged=True
+3     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-0.73477193 converged=True
+24    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.78113417 converged=True
+64    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.62571284 converged=True
+64    BEST M=1 E=-3.0641924 db_index=634
+13    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-6.12103458 converged=True
+35    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-1.88566268 converged=True
+49    M=3 start=[np.float64(0.0), np.float64(3.0)] E=17.11155835 converged=True
+24    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.93504208 converged=True
+3     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=1.94293851 converged=True
+65    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.89535477 converged=True
+13    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-4.24302579 converged=True
+35    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-2.39884329 converged=True
+24    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.01896436 converged=True
+3     M=4 start=[np.float64(3.0), np.float64(1.0)] E=5.39138466 converged=True
+65    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.76051374 converged=True
+13    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.01545691 converged=True
+49    M=5 start=[np.float64(2.0), np.float64(3.0)] E=22.58485012 converged=True
+49    BEST M=1 E=11.82854713 db_index=619
+35    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-2.85091718 converged=True
+35    BEST M=0 E=-2.92396418 db_index=605
+24    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-1.76202079 converged=True
+24    BEST M=0 E=-4.78113417 db_index=594
+3     M=6 start=[np.float64(3.0), np.float64(3.0)] E=11.53571696 converged=True
+3     BEST M=0 E=-0.73477193 db_index=573
+65    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.5691935 converged=True
+65    BEST M=1 E=-2.89535477 db_index=635
+13    M=6 start=[np.float64(3.0), np.float64(3.0)] E=1.27129521 converged=True
+13    BEST M=0 E=-6.12103458 db_index=583
+50    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=2.07158637 converged=True
+36    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=140.83428612 converged=True
+25    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.65012897 converged=True
+4     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-2.07956455 converged=True
+14    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-6.09517647 converged=True
+66    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.89535477 converged=True
+50    M=3 start=[np.float64(0.0), np.float64(3.0)] E=6.26985996 converged=True
+36    M=3 start=[np.float64(0.0), np.float64(3.0)] E=145.75311914 converged=True
+25    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.81763317 converged=True
+4     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=0.60915986 converged=True
+14    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-4.37280688 converged=True
+66    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.76051374 converged=True
+50    M=5 start=[np.float64(2.0), np.float64(3.0)] E=10.5562664 converged=True
+50    BEST M=1 E=2.07158637 db_index=620
+25    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.97888863 converged=True
+14    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.30749427 converged=True
+4     M=4 start=[np.float64(3.0), np.float64(1.0)] E=3.79954907 converged=True
+66    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.5691935 converged=True
+66    BEST M=1 E=-2.89535477 db_index=636
+51    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-1.75485382 converged=True
+36    M=5 start=[np.float64(2.0), np.float64(3.0)] E=150.96317923 converged=False
+36    BEST M=1 E=140.83428612 db_index=606
+25    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-1.88716264 converged=True
+25    BEST M=0 E=-4.65012897 db_index=595
+14    M=6 start=[np.float64(3.0), np.float64(3.0)] E=0.7965061 converged=True
+14    BEST M=0 E=-6.09517647 db_index=584
+4     M=6 start=[np.float64(3.0), np.float64(3.0)] E=9.75027 converged=True
+4     BEST M=0 E=-2.07956455 db_index=574
+67    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.75824582 converged=True
+51    M=3 start=[np.float64(0.0), np.float64(3.0)] E=1.75908143 converged=True
+26    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.52418371 converged=True
+37    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=122.11531812 converged=True
+15    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-6.02724479 converged=True
+5     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-3.16146093 converged=True
+67    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.59851917 converged=True
+51    M=5 start=[np.float64(2.0), np.float64(3.0)] E=5.30436626 converged=True
+51    BEST M=1 E=-1.75485382 db_index=621
+26    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.69714954 converged=True
+37    M=3 start=[np.float64(0.0), np.float64(3.0)] E=127.75126306 converged=True
+15    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-4.45114221 converged=True
+67    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.51986623 converged=True
+67    BEST M=1 E=-2.75824582 db_index=637
+5     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-0.47378995 converged=True
+52    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-3.88587281 converged=True
+26    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.93047254 converged=True
+37    M=5 start=[np.float64(2.0), np.float64(3.0)] E=133.4116314 converged=True
+37    BEST M=1 E=122.11531812 db_index=607
+15    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.53796953 converged=True
+68    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.64889367 converged=True
+5     M=4 start=[np.float64(3.0), np.float64(1.0)] E=2.46972417 converged=True
+52    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-0.9763691 converged=True
+26    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-1.99844585 converged=True
+26    BEST M=0 E=-4.52418371 db_index=596
+38    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=105.37076416 converged=True
+15    M=6 start=[np.float64(3.0), np.float64(3.0)] E=0.37861151 converged=True
+15    BEST M=0 E=-6.02724479 db_index=585
+68    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.46468848 converged=True
+5     M=6 start=[np.float64(3.0), np.float64(3.0)] E=8.23992177 converged=True
+5     BEST M=0 E=-3.16146093 db_index=575
+52    M=5 start=[np.float64(2.0), np.float64(3.0)] E=1.92331588 converged=True
+52    BEST M=1 E=-3.88587281 db_index=622
+27    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.40347195 converged=True
+38    M=3 start=[np.float64(0.0), np.float64(3.0)] E=111.64346687 converged=True
+16    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-5.9256611 converged=True
+68    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.47774968 converged=True
+68    BEST M=1 E=-2.64889367 db_index=638
+6     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.02032912 converged=True
+53    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-4.93054961 converged=True
+27    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.57492151 converged=True
+16    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-4.48671044 converged=True
+38    M=5 start=[np.float64(2.0), np.float64(3.0)] E=117.94772481 converged=True
+38    BEST M=1 E=105.37076416 db_index=608
+69    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.56268857 converged=True
+6     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-1.34422851 converged=True
+53    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.54992766 converged=True
+27    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.87540498 converged=True
+16    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.71623191 converged=True
+39    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=90.71993289 converged=True
+69    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.35864371 converged=True
+6     M=4 start=[np.float64(3.0), np.float64(1.0)] E=1.36382407 converged=True
+53    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-0.20444305 converged=True
+53    BEST M=1 E=-4.93054961 db_index=623
+27    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-2.09740144 converged=True
+27    BEST M=0 E=-4.40347195 db_index=597
+16    M=6 start=[np.float64(3.0), np.float64(3.0)] E=0.01011142 converged=True
+16    BEST M=0 E=-5.9256611 db_index=586
+69    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.44246472 converged=True
+69    BEST M=1 E=-2.56268857 db_index=639
+39    M=3 start=[np.float64(0.0), np.float64(3.0)] E=97.2074896 converged=True
+6     M=6 start=[np.float64(3.0), np.float64(3.0)] E=6.96607538 converged=True
+6     BEST M=0 E=-4.02032912 db_index=576
+28    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.28811413 converged=True
+54    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-5.29954359 converged=True
+17    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-5.79761692 converged=True
+70    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.49514537 converged=True
+7     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.69006333 converged=True
+39    M=5 start=[np.float64(2.0), np.float64(3.0)] E=104.10097753 converged=True
+39    BEST M=1 E=90.71993289 db_index=609
+28    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.45377831 converged=True
+54    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-3.09974557 converged=True
+17    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-4.48711453 converged=True
+70    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.27606386 converged=True
+7     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-2.03491115 converged=True
+40    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=77.88621355 converged=True
+28    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.81512763 converged=True
+54    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-1.50201576 converged=True
+54    BEST M=1 E=-5.29954359 db_index=624
+17    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.85029249 converged=True
+70    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.41343512 converged=True
+70    BEST M=1 E=-2.49514537 db_index=640
+7     M=4 start=[np.float64(3.0), np.float64(1.0)] E=0.44925272 converged=True
+28    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-2.18537722 converged=True
+28    BEST M=0 E=-4.28811413 db_index=598
+55    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-5.40487036 converged=True
+17    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-0.31534061 converged=True
+17    BEST M=0 E=-5.79761692 db_index=587
+40    M=3 start=[np.float64(0.0), np.float64(3.0)] E=84.36817501 converged=True
+71    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.44239708 converged=True
+7     M=6 start=[np.float64(3.0), np.float64(3.0)] E=5.89562527 converged=True
+7     BEST M=0 E=-4.69006333 db_index=577
+29    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.17819665 converged=True
+18    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-5.65010858 converged=True
+55    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-3.65925355 converged=True
+71    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.21217682 converged=True
+8     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-5.19978877 converged=True
+40    M=5 start=[np.float64(2.0), np.float64(3.0)] E=91.66997416 converged=True
+40    BEST M=1 E=77.88621355 db_index=610
+29    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.337201 converged=True
+18    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-4.45874623 converged=True
+55    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.2593571 converged=True
+55    BEST M=1 E=-5.40487036 db_index=625
+71    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.38980933 converged=True
+71    BEST M=1 E=-2.44239708 db_index=641
+41    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=66.58220391 converged=True
+8     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-2.57404825 converged=True
+29    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.75087274 converged=True
+18    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.94701061 converged=True
+56    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-5.34390867 converged=True
+72    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.40128812 converged=True
+41    M=3 start=[np.float64(0.0), np.float64(3.0)] E=73.01951589 converged=True
+29    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-2.26357425 converged=True
+29    BEST M=0 E=-4.17819665 db_index=599
+8     M=4 start=[np.float64(3.0), np.float64(1.0)] E=-0.30216334 converged=True
+18    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-0.60321076 converged=True
+18    BEST M=0 E=-5.65010858 db_index=588
+56    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-3.98831873 converged=True
+72    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.16284524 converged=True
+30    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-4.07378186 converged=True
+41    M=5 start=[np.float64(2.0), np.float64(3.0)] E=80.28557865 converged=True
+41    BEST M=1 E=66.58220391 db_index=611
+8     M=6 start=[np.float64(3.0), np.float64(3.0)] E=4.86759155 converged=True
+8     BEST M=0 E=-5.19978877 db_index=578
+19    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-5.49897108 converged=True
+72    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.37092538 converged=True
+72    BEST M=1 E=-2.40128812 db_index=642
+56    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.67197029 converged=True
+56    BEST M=1 E=-5.34390867 db_index=626
+30    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.22532031 converged=True
+42    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=56.55269231 converged=True
+9     M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-5.57471733 converged=True
+19    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-4.40692519 converged=True
+73    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.36604909 converged=True
+57    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-5.10833535 converged=True
+30    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.68368972 converged=True
+42    M=3 start=[np.float64(0.0), np.float64(3.0)] E=62.9234978 converged=True
+19    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.01225527 converged=True
+9     M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-2.99437817 converged=True
+73    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.12473948 converged=True
+57    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-4.09209892 converged=True
+30    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-2.33304971 converged=True
+30    BEST M=0 E=-4.07378186 db_index=600
+19    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-0.85816506 converged=True
+19    BEST M=0 E=-5.49897108 db_index=589
+42    M=5 start=[np.float64(2.0), np.float64(3.0)] E=70.11992013 converged=True
+42    BEST M=1 E=56.55269231 db_index=612
+73    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.35595859 converged=True
+73    BEST M=1 E=-2.36604909 db_index=643
+9     M=4 start=[np.float64(3.0), np.float64(1.0)] E=-0.98633425 converged=True
+57    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.86987218 converged=True
+57    BEST M=1 E=-5.10833535 db_index=627
+31    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-3.97491485 converged=True
+20    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-5.34903057 converged=True
+43    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=47.59375316 converged=True
+74    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.34438524 converged=True
+9     M=6 start=[np.float64(3.0), np.float64(3.0)] E=3.94049599 converged=True
+9     BEST M=0 E=-5.57471733 db_index=579
+58    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-4.77945847 converged=True
+31    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.11818329 converged=True
+20    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-4.33647228 converged=True
+43    M=3 start=[np.float64(0.0), np.float64(3.0)] E=53.88790967 converged=True
+10    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-5.83670773 converged=True
+74    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.09526222 converged=True
+31    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.61447159 converged=True
+58    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-4.05451805 converged=True
+20    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.05104961 converged=True
+43    M=5 start=[np.float64(2.0), np.float64(3.0)] E=60.74745169 converged=True
+43    BEST M=1 E=47.59375316 db_index=613
+10    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-3.43056004 converged=True
+74    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.34425934 converged=True
+74    BEST M=1 E=-2.34438524 db_index=644
+31    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-2.39475133 converged=True
+31    BEST M=0 E=-3.97491485 db_index=601
+58    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.93847027 converged=True
+58    BEST M=1 E=-4.77945847 db_index=628
+20    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-1.08421025 converged=True
+20    BEST M=0 E=-5.34903057 db_index=590
+44    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=39.5692437 converged=True
+10    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-1.65210963 converged=True
+75    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.32496987 converged=True
+32    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-3.53459527 converged=True
+59    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-4.42034013 converged=True
+21    M=0 start=[np.float64(3.0), np.float64(-3.0)] E=-5.20148359 converged=True
+44    M=3 start=[np.float64(0.0), np.float64(3.0)] E=45.78597068 converged=True
+10    M=6 start=[np.float64(3.0), np.float64(3.0)] E=3.13305806 converged=True
+10    BEST M=0 E=-5.83670773 db_index=580
+75    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.07242327 converged=True
+32    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-2.62096641 converged=True
+59    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-3.93078718 converged=True
+21    M=2 start=[np.float64(3.0), np.float64(-1.0)] E=-4.25100102 converged=True
+44    M=5 start=[np.float64(2.0), np.float64(3.0)] E=52.32793082 converged=True
+44    BEST M=1 E=39.5692437 db_index=614
+75    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.3350275 converged=True
+75    BEST M=5 E=-2.3350275 db_index=645
+32    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-3.23019373 converged=True
+59    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.93298613 converged=True
+59    BEST M=1 E=-4.42034013 db_index=629
+21    M=4 start=[np.float64(3.0), np.float64(1.0)] E=-4.0676939 converged=True
+45    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=32.41020283 converged=True
+32    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-2.62669379 converged=True
+32    BEST M=0 E=-3.53459527 db_index=602
+76    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-2.32634366 converged=True
+60    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-4.08093351 converged=True
+21    M=6 start=[np.float64(3.0), np.float64(3.0)] E=-1.28481157 converged=True
+21    BEST M=0 E=-5.20148359 db_index=591
+45    M=3 start=[np.float64(0.0), np.float64(3.0)] E=38.55654973 converged=True
+76    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-2.07389109 converged=True
+60    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-3.75741012 converged=True
+45    M=5 start=[np.float64(2.0), np.float64(3.0)] E=44.74349203 converged=True
+45    BEST M=1 E=32.41020283 db_index=615
+76    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.33557875 converged=True
+76    BEST M=5 E=-2.33557875 db_index=646
+60    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.88820736 converged=True
+60    BEST M=1 E=-4.08093351 db_index=630
+46    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=26.08861374 converged=True
+61    M=1 start=[np.float64(-2.0), np.float64(3.0)] E=-3.77518211 converged=True
+46    M=3 start=[np.float64(0.0), np.float64(3.0)] E=32.17679835 converged=True
+61    M=3 start=[np.float64(0.0), np.float64(3.0)] E=-3.5585409 converged=True
+46    M=5 start=[np.float64(2.0), np.float64(3.0)] E=37.99712178 converged=True
+46    BEST M=1 E=26.08861374 db_index=616
+61    M=5 start=[np.float64(2.0), np.float64(3.0)] E=-2.82526127 converged=True
+61    BEST M=1 E=-3.77518211 db_index=631

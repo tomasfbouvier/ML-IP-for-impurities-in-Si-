@@ -1,250 +1,318 @@
-LAMMPS (30 Mar 2026)
+LAMMPS (30 Sep 2026 - Update 1)
 Running on 17 partitions of processors
-Use the NEP4 potential with 1 atom type.
+Use the nep model with 1 atom type.
     type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
     has flexible ZBL.
     n_max_radial = 12.
     n_max_angular = 8.
     basis_size_radial = 12.
     basis_size_angular = 12.
-    l_max_3body = 6.
-    l_max_4body = 2.
-    l_max_5body = 1.
-    ANN = 76-50-1.
-    number of neural network parameters = 3901.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
     number of descriptor parameters = 286.
-    total number of parameters = 4187.
-Use the NEP4 potential with 1 atom type.
+    total number of parameters = 3287.
+Use the nep model with 1 atom type.
     type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
     has flexible ZBL.
     n_max_radial = 12.
     n_max_angular = 8.
     basis_size_radial = 12.
     basis_size_angular = 12.
-    l_max_3body = 6.
-    l_max_4body = 2.
-    l_max_5body = 1.
-    ANN = 76-50-1.
-    number of neural network parameters = 3901.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
     number of descriptor parameters = 286.
-    total number of parameters = 4187.
+    total number of parameters = 3287.
+Use the nep model with 1 atom type.
+    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
+    has flexible ZBL.
+    n_max_radial = 12.
+    n_max_angular = 8.
+    basis_size_radial = 12.
+    basis_size_angular = 12.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
+    number of descriptor parameters = 286.
+    total number of parameters = 3287.
+Use the nep model with 1 atom type.
+    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
+    has flexible ZBL.
+    n_max_radial = 12.
+    n_max_angular = 8.
+    basis_size_radial = 12.
+    basis_size_angular = 12.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
+    number of descriptor parameters = 286.
+    total number of parameters = 3287.
+Use the nep model with 1 atom type.
+    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
+    has flexible ZBL.
+    n_max_radial = 12.
+    n_max_angular = 8.
+    basis_size_radial = 12.
+    basis_size_angular = 12.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
+    number of descriptor parameters = 286.
+    total number of parameters = 3287.
+Use the nep model with 1 atom type.
+    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
+    has flexible ZBL.
+    n_max_radial = 12.
+    n_max_angular = 8.
+    basis_size_radial = 12.
+    basis_size_angular = 12.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
+    number of descriptor parameters = 286.
+    total number of parameters = 3287.
+Use the nep model with 1 atom type.
+    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
+    has flexible ZBL.
+    n_max_radial = 12.
+    n_max_angular = 8.
+    basis_size_radial = 12.
+    basis_size_angular = 12.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
+    number of descriptor parameters = 286.
+    total number of parameters = 3287.
+Use the nep model with 1 atom type.
+    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
+    has flexible ZBL.
+    n_max_radial = 12.
+    n_max_angular = 8.
+    basis_size_radial = 12.
+    basis_size_angular = 12.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
+    number of descriptor parameters = 286.
+    total number of parameters = 3287.
+Use the nep model with 1 atom type.
+    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
+    has flexible ZBL.
+    n_max_radial = 12.
+    n_max_angular = 8.
+    basis_size_radial = 12.
+    basis_size_angular = 12.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
+    number of descriptor parameters = 286.
+    total number of parameters = 3287.
+Use the nep model with 1 atom type.
+    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
+    has flexible ZBL.
+    n_max_radial = 12.
+    n_max_angular = 8.
+    basis_size_radial = 12.
+    basis_size_angular = 12.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+Use the nep model with 1 atom type.
+    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
+    has flexible ZBL.
+    n_max_radial = 12.
+    n_max_angular = 8.
+    basis_size_radial = 12.
+    basis_size_angular = 12.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
+    number of descriptor parameters = 286.
+    total number of parameters = 3287.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
+    number of descriptor parameters = 286.
+    total number of parameters = 3287.
+Use the nep model with 1 atom type.
+    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
+    has flexible ZBL.
+    n_max_radial = 12.
+    n_max_angular = 8.
+    basis_size_radial = 12.
+    basis_size_angular = 12.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
+    number of descriptor parameters = 286.
+    total number of parameters = 3287.
+Use the nep model with 1 atom type.
+    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
+    has flexible ZBL.
+    n_max_radial = 12.
+    n_max_angular = 8.
+    basis_size_radial = 12.
+    basis_size_angular = 12.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
+    number of descriptor parameters = 286.
+    total number of parameters = 3287.
+Use the nep model with 1 atom type.
+    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
+    has flexible ZBL.
+    n_max_radial = 12.
+    n_max_angular = 8.
+    basis_size_radial = 12.
+    basis_size_angular = 12.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
+    number of descriptor parameters = 286.
+    total number of parameters = 3287.
+Use the nep model with 1 atom type.
+    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
+    has flexible ZBL.
+    n_max_radial = 12.
+    n_max_angular = 8.
+    basis_size_radial = 12.
+    basis_size_angular = 12.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
+    number of descriptor parameters = 286.
+    total number of parameters = 3287.
 Reading NEB coordinate file(s) ...
-Use the NEP4 potential with 1 atom type.
+Use the nep model with 1 atom type.
     type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
     has flexible ZBL.
     n_max_radial = 12.
     n_max_angular = 8.
     basis_size_radial = 12.
     basis_size_angular = 12.
-    l_max_3body = 6.
-    l_max_4body = 2.
-    l_max_5body = 1.
-    ANN = 76-50-1.
-    number of neural network parameters = 3901.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
     number of descriptor parameters = 286.
-    total number of parameters = 4187.
-Use the NEP4 potential with 1 atom type.
+    total number of parameters = 3287.
+Use the nep model with 1 atom type.
     type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
     has flexible ZBL.
     n_max_radial = 12.
     n_max_angular = 8.
     basis_size_radial = 12.
     basis_size_angular = 12.
-    l_max_3body = 6.
-    l_max_4body = 2.
-    l_max_5body = 1.
-    ANN = 76-50-1.
-    number of neural network parameters = 3901.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
     number of descriptor parameters = 286.
-    total number of parameters = 4187.
-Use the NEP4 potential with 1 atom type.
-    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
-    has flexible ZBL.
-    n_max_radial = 12.
-    n_max_angular = 8.
-    basis_size_radial = 12.
-    basis_size_angular = 12.
-    l_max_3body = 6.
-    l_max_4body = 2.
-    l_max_5body = 1.
-    ANN = 76-50-1.
-    number of neural network parameters = 3901.
-    number of descriptor parameters = 286.
-    total number of parameters = 4187.
-Use the NEP4 potential with 1 atom type.
-    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
-    has flexible ZBL.
-    n_max_radial = 12.
-    n_max_angular = 8.
-    basis_size_radial = 12.
-    basis_size_angular = 12.
-    l_max_3body = 6.
-    l_max_4body = 2.
-    l_max_5body = 1.
-    ANN = 76-50-1.
-    number of neural network parameters = 3901.
-    number of descriptor parameters = 286.
-    total number of parameters = 4187.
-Use the NEP4 potential with 1 atom type.
-    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
-    has flexible ZBL.
-    n_max_radial = 12.
-    n_max_angular = 8.
-    basis_size_radial = 12.
-    basis_size_angular = 12.
-    l_max_3body = 6.
-    l_max_4body = 2.
-    l_max_5body = 1.
-    ANN = 76-50-1.
-    number of neural network parameters = 3901.
-    number of descriptor parameters = 286.
-    total number of parameters = 4187.
-Use the NEP4 potential with 1 atom type.
-    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
-    has flexible ZBL.
-    n_max_radial = 12.
-    n_max_angular = 8.
-    basis_size_radial = 12.
-    basis_size_angular = 12.
-    l_max_3body = 6.
-    l_max_4body = 2.
-    l_max_5body = 1.
-    ANN = 76-50-1.
-    number of neural network parameters = 3901.
-    number of descriptor parameters = 286.
-    total number of parameters = 4187.
-Use the NEP4 potential with 1 atom type.
-    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
-    has flexible ZBL.
-    n_max_radial = 12.
-    n_max_angular = 8.
-    basis_size_radial = 12.
-    basis_size_angular = 12.
-    l_max_3body = 6.
-    l_max_4body = 2.
-    l_max_5body = 1.
-    ANN = 76-50-1.
-    number of neural network parameters = 3901.
-    number of descriptor parameters = 286.
-    total number of parameters = 4187.
-Use the NEP4 potential with 1 atom type.
-    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
-    has flexible ZBL.
-    n_max_radial = 12.
-    n_max_angular = 8.
-    basis_size_radial = 12.
-    basis_size_angular = 12.
-    l_max_3body = 6.
-    l_max_4body = 2.
-    l_max_5body = 1.
-    ANN = 76-50-1.
-    number of neural network parameters = 3901.
-    number of descriptor parameters = 286.
-    total number of parameters = 4187.
-Use the NEP4 potential with 1 atom type.
-    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
-    has flexible ZBL.
-    n_max_radial = 12.
-    n_max_angular = 8.
-    basis_size_radial = 12.
-    basis_size_angular = 12.
-    l_max_3body = 6.
-    l_max_4body = 2.
-    l_max_5body = 1.
-    ANN = 76-50-1.
-    number of neural network parameters = 3901.
-    number of descriptor parameters = 286.
-    total number of parameters = 4187.
-Use the NEP4 potential with 1 atom type.
-    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
-    has flexible ZBL.
-    n_max_radial = 12.
-    n_max_angular = 8.
-    basis_size_radial = 12.
-    basis_size_angular = 12.
-    l_max_3body = 6.
-    l_max_4body = 2.
-    l_max_5body = 1.
-    ANN = 76-50-1.
-    number of neural network parameters = 3901.
-    number of descriptor parameters = 286.
-    total number of parameters = 4187.
-Use the NEP4 potential with 1 atom type.
-    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
-    has flexible ZBL.
-    n_max_radial = 12.
-    n_max_angular = 8.
-    basis_size_radial = 12.
-    basis_size_angular = 12.
-    l_max_3body = 6.
-    l_max_4body = 2.
-    l_max_5body = 1.
-    ANN = 76-50-1.
-    number of neural network parameters = 3901.
-    number of descriptor parameters = 286.
-    total number of parameters = 4187.
-Use the NEP4 potential with 1 atom type.
-    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
-    has flexible ZBL.
-    n_max_radial = 12.
-    n_max_angular = 8.
-    basis_size_radial = 12.
-    basis_size_angular = 12.
-    l_max_3body = 6.
-    l_max_4body = 2.
-    l_max_5body = 1.
-    ANN = 76-50-1.
-    number of neural network parameters = 3901.
-    number of descriptor parameters = 286.
-    total number of parameters = 4187.
-Use the NEP4 potential with 1 atom type.
-    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
-    has flexible ZBL.
-    n_max_radial = 12.
-    n_max_angular = 8.
-    basis_size_radial = 12.
-    basis_size_angular = 12.
-    l_max_3body = 6.
-    l_max_4body = 2.
-    l_max_5body = 1.
-    ANN = 76-50-1.
-    number of neural network parameters = 3901.
-    number of descriptor parameters = 286.
-    total number of parameters = 4187.
-Use the NEP4 potential with 1 atom type.
-    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
-    has flexible ZBL.
-    n_max_radial = 12.
-    n_max_angular = 8.
-    basis_size_radial = 12.
-    basis_size_angular = 12.
-    l_max_3body = 6.
-    l_max_4body = 2.
-    l_max_5body = 1.
-    ANN = 76-50-1.
-    number of neural network parameters = 3901.
-    number of descriptor parameters = 286.
-    total number of parameters = 4187.
-Use the NEP4 potential with 1 atom type.
-    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
-    has flexible ZBL.
-    n_max_radial = 12.
-    n_max_angular = 8.
-    basis_size_radial = 12.
-    basis_size_angular = 12.
-    l_max_3body = 6.
-    l_max_4body = 2.
-    l_max_5body = 1.
-    ANN = 76-50-1.
-    number of neural network parameters = 3901.
-    number of descriptor parameters = 286.
-    total number of parameters = 4187.
+    total number of parameters = 3287.
 Setting up regular NEB ...
     Step     MaxReplicaForce  MaxAtomForce      GradV0         GradV1         GradVc          EBF            EBR            RDT            RD1            PE1            RD2            PE2            RD3            PE3            RD4            PE4            RD5            PE5            RD6            PE6            RD7            PE7            RD8            PE8            RD9            PE9            RD10           PE10           RD11           PE11           RD12           PE12           RD13           PE13           RD14           PE14           RD15           PE15           RD16           PE16           RD17           PE17      
-         0   2.0297298        0.83478791     0.22996108     0.94737403     2.0377987      0.92567312     0.66242703     2.0089471      0              -1173.9408     0.0625         -1173.899      0.125          -1173.8123     0.1875         -1173.6928     0.25           -1173.5464     0.3125         -1173.3816     0.375          -1173.218      0.4375         -1173.0903     0.5            -1173.0189     0.5625         -1173.0151     0.625          -1173.0786     0.6875         -1173.1898     0.75           -1173.3224     0.8125         -1173.4516     0.875          -1173.5649     0.9375         -1173.6477     1              -1173.6776     
-        22   0.86451002       0.10286254     0.20687426     0.2674608      0.80526674     0.78827501     0.54757197     2.0484629      0              -1173.9448     0.065361308    -1173.9103     0.12737722     -1173.8455     0.18966771     -1173.7574     0.25193726     -1173.6429     0.31448768     -1173.5056     0.37722001     -1173.3589     0.43970126     -1173.2361     0.50215981     -1173.164      0.56380495     -1173.1565     0.62612608     -1173.218      0.68853363     -1173.3261     0.75119056     -1173.4448     0.81374432     -1173.5494     0.87624156     -1173.6315     0.93863949     -1173.686      1              -1173.7041     
+         0   2.5225097        1.2828855      0.23942982     1.1497904      2.523214       1.134522       0.64849579     2.1160457      0              -1174.7347     0.0625         -1174.6875     0.125          -1174.5535     0.1875         -1174.3539     0.25           -1174.1276     0.3125         -1173.9144     0.375          -1173.7444     0.4375         -1173.6385     0.5            -1173.6002     0.5625         -1173.6242     0.625          -1173.6975     0.6875         -1173.8043     0.75           -1173.9164     0.8125         -1174.0214     0.875          -1174.1255     0.9375         -1174.2133     1              -1174.2487     
+        39   0.42357652       0.025133503    0.044381904    0.053872189    0.21874734     0.69384405     0.23897976     3.0589227      0              -1174.7531     0.059212531    -1174.7343     0.1122477      -1174.6715     0.16453585     -1174.5397     0.21559268     -1174.4076     0.27706104     -1174.3625     0.35511374     -1174.3708     0.43740257     -1174.3698     0.51394017     -1174.2749     0.5834129      -1174.1923     0.64762459     -1174.128      0.71470458     -1174.0592     0.77416743     -1174.1111     0.82987049     -1174.1883     0.88620262     -1174.2428     0.94339018     -1174.2817     1              -1174.2982     
 Setting up climbing ...
-Climbing replica = 10
+Climbing replica = 12
     Step     MaxReplicaForce  MaxAtomForce      GradV0         GradV1         GradVc          EBF            EBR            RDT            RD1            PE1            RD2            PE2            RD3            PE3            RD4            PE4            RD5            PE5            RD6            PE6            RD7            PE7            RD8            PE8            RD9            PE9            RD10           PE10           RD11           PE11           RD12           PE12           RD13           PE13           RD14           PE14           RD15           PE15           RD16           PE16           RD17           PE17      
-        22   0.86451002       0.10286254     0.20687426     0.2674608      0.80526674     0.78827501     0.54757197     2.0484629      0              -1173.9448     0.065361308    -1173.9103     0.12737722     -1173.8455     0.18966771     -1173.7574     0.25193726     -1173.6429     0.31448768     -1173.5056     0.37722001     -1173.3589     0.43970126     -1173.2361     0.50215981     -1173.164      0.56380495     -1173.1565     0.62612608     -1173.218      0.68853363     -1173.3261     0.75119056     -1173.4448     0.81374432     -1173.5494     0.87624156     -1173.6315     0.93863949     -1173.686      1              -1173.7041     
-        44   0.67697126       0.068830181    0.18859911     0.19837068     0.61576076     0.76030428     0.52067946     2.091572       0              -1173.9476     0.06733665     -1173.9156     0.12869255     -1173.859      0.19095546     -1173.7823     0.25350988     -1173.6783     0.31658599     -1173.5472     0.37999386     -1173.4019     0.44254478     -1173.2758     0.50441902     -1173.199      0.55813654     -1173.1873     0.62648344     -1173.2515     0.68862737     -1173.3608     0.75149125     -1173.4792     0.81443454     -1173.578      0.87720044     -1173.6502     0.93950469     -1173.6946     1              -1173.7079     
+        39   0.42357652       0.025133503    0.044381904    0.053872189    0.21874734     0.69384405     0.23897976     3.0589227      0              -1174.7531     0.059212531    -1174.7343     0.1122477      -1174.6715     0.16453585     -1174.5397     0.21559268     -1174.4076     0.27706104     -1174.3625     0.35511374     -1174.3708     0.43740257     -1174.3698     0.51394017     -1174.2749     0.5834129      -1174.1923     0.64762459     -1174.128      0.71470458     -1174.0592     0.77416743     -1174.1111     0.82987049     -1174.1883     0.88620262     -1174.2428     0.94339018     -1174.2817     1              -1174.2982     
+        61   0.24174166       0.0096222951   0.040084046    0.038924787    0.19926754     0.69134719     0.23650944     3.0346664      0              -1174.7532     0.0577181      -1174.7361     0.10946978     -1174.6762     0.16132719     -1174.5458     0.2134189      -1174.4113     0.27625589     -1174.3667     0.35400391     -1174.3776     0.43390819     -1174.3753     0.51115402     -1174.2795     0.58099506     -1174.1946     0.64410513     -1174.1302     0.7106052      -1174.0619     0.77186191     -1174.113      0.82861482     -1174.1903     0.88567153     -1174.2447     0.94331616     -1174.2826     1              -1174.2984     

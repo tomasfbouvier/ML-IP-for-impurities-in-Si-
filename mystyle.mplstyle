@@ -1,0 +1,24 @@
+# my_custom_style.mplstyle
+
+# Spines
+axes.spines.right  : False
+axes.spines.top    : False
+
+# Ticks
+xtick.direction    : in
+ytick.direction    : in
+xtick.labelsize    : 12
+ytick.labelsize    : 12
+xtick.major.locator : matplotlib.ticker.MultipleLocator(4)
+ytick.major.locator : matplotlib.ticker.MultipleLocator(5)
+
+# Font sizes for axis labels
+axes.labelsize      : 15   # Font size for x and y axis labels (xlabel, ylabel)
+
+# Font size for the legend
+legend.fontsize     : 12   # Font size for legend text
+legend.title_fontsize : 15
+
+axes.formatter.use_mathtext : True
+axes.formatter.limits : -4, 4
+lines.linewidth : 2.0

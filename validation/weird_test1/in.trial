@@ -10,7 +10,7 @@ variable seed equal 11 #uloop 16
 pair_style hybrid/overlay eam/fs tabgap nep
 pair_coeff * * eam/fs Bi-Si.eam.fs Si Bi 
 pair_coeff * * tabgap Bi-Si.tabgap Si Bi no yes 
-pair_coeff * * nep nep.txt Si NULL 
+pair_coeff * * nep ../../Si/nep.txt Si NULL 
 
 thermo 10
 

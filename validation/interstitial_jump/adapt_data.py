@@ -19,8 +19,8 @@ def adapt_data(file, refference):
         mod.reference.load(refference, atom_style = 'atomic')
 
         # Expression selection:
-        pipeline.modifiers.append(ExpressionSelectionModifier(expression = 'DisplacementMagnitude < 0.01'))
-        pipeline.modifiers.append(DeleteSelectedModifier())
+        #pipeline.modifiers.append(ExpressionSelectionModifier(expression = 'DisplacementMagnitude < 0.1'))
+        #pipeline.modifiers.append(DeleteSelectedModifier())
         data=pipeline.compute()
 
     export_file(pipeline, "final.data", "lammps/dump",
