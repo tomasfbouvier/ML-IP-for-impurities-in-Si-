@@ -2,6 +2,7 @@
 
 Interatomic potentials for Si with P, Sb and Bi impurities (eam/fs + tabgap for Si–X/X–X, NEP for Si),
 targeting a PRL submission. Test-specific notes are in `validation/CLAUDE.md`.
+tabGAP (fitting/tabulation code) is not part of this repo: `git clone https://gitlab.com/jezper/tabgap.git` into `tabgap/` (ignored).
 
 ## Figure conventions (paper: Physical Review Letters)
 

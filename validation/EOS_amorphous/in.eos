@@ -1,0 +1,57 @@
+# Quasi-equilibrium EOS of a-Si, protocol of Vazquez & Djurabekova, PRMaterials 5, 065603 (2021), Fig. 2 / Fig. S2.
+# One pressure per run, NPT (Nose-Hoover) at P throughout:
+#   0) 300 K, 20 ps: adapt the given a-Si to the potential and pressure       -> equil_<tag>.dat
+#   1) heat 300 -> 3500 K at rh K/fs                    -> heat_<tag>.dat     (= rho_qEOS(T,P))
+#   2) from the melt, cool 3500 -> 300 K at rf K/fs     -> coolfast_<tag>.dat
+#   3) from the melt, cool 3500 -> 300 K at rs K/fs     -> coolslow_<tag>.dat
+# .dat columns (1 ps averages): step T(K) P(bar) density(g/cm3) pe/atom(eV);  <tag> = <pot>_<P>GPa
+# usage: lmp -in in.eos -var pot sw|nep -var P 0|1|2  [-var nepfile <path> -var rh 0.002 -var rf 0.02 -var rs 0.002]
+variable pot  index sw
+variable P    index 0
+variable rh   index 0.002
+variable rf   index 0.02
+variable rs   index 0.002
+variable seed index 4928
+variable nepfile index ../../Si/nep.txt
+variable Tlo  equal 300.0
+variable Thi  equal 3500.0
+variable tag  string ${pot}_${P}GPa
+variable Pbar equal ${P}*10000.0
+variable nh   equal round((${Thi}-${Tlo})/(${rh}*1000))*1000
+variable nf   equal round((${Thi}-${Tlo})/(${rf}*1000))*1000
+variable ns   equal round((${Thi}-${Tlo})/(${rs}*1000))*1000
+
+# 0) + 1) equilibrate and heat
+units           metal
+boundary        p p p
+atom_style      atomic
+read_data       amorphous.data
+variable        out string equil_${tag}
+include         setup.mod
+velocity        all create ${Tlo} ${seed} mom yes rot yes dist gaussian
+fix             npt all npt temp ${Tlo} ${Tlo} 0.1 iso ${Pbar} ${Pbar} 1.0
+run             20000
+unfix           avg
+variable        out string heat_${tag}
+fix             avg all ave/time 10 100 1000 c_thermo_temp c_thermo_press v_rho v_pea file ${out}.dat
+fix             npt all npt temp ${Tlo} ${Thi} 0.1 iso ${Pbar} ${Pbar} 1.0
+run             ${nh}
+write_restart   melt_${tag}.restart
+
+# 2) fast cooling from the melt
+clear
+read_restart    melt_${tag}.restart
+variable        out string coolfast_${tag}
+include         setup.mod
+fix             npt all npt temp ${Thi} ${Tlo} 0.1 iso ${Pbar} ${Pbar} 1.0
+run             ${nf}
+write_data      coolfast_${tag}.data
+
+# 3) slow cooling from the melt
+clear
+read_restart    melt_${tag}.restart
+variable        out string coolslow_${tag}
+include         setup.mod
+fix             npt all npt temp ${Thi} ${Tlo} 0.1 iso ${Pbar} ${Pbar} 1.0
+run             ${ns}
+write_data      coolslow_${tag}.data

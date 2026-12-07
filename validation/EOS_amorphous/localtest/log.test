@@ -1,0 +1,351 @@
+LAMMPS (30 Sep 2026 - Update 1)
+OMP_NUM_THREADS environment is not set. Defaulting to 1 thread.
+  using 1 OpenMP thread(s) per MPI task
+# Quasi-equilibrium EOS of a-Si, protocol of Vazquez & Djurabekova, PRMaterials 5, 065603 (2021), Fig. 2 / Fig. S2.
+# One pressure per run, NPT (Nose-Hoover) at P throughout:
+#   0) 300 K, 20 ps: adapt the given a-Si to the potential and pressure       -> equil_<tag>.dat
+#   1) heat 300 -> 3500 K at rh K/fs                    -> heat_<tag>.dat     (= rho_qEOS(T,P))
+#   2) from the melt, cool 3500 -> 300 K at rf K/fs     -> coolfast_<tag>.dat
+#   3) from the melt, cool 3500 -> 300 K at rs K/fs     -> coolslow_<tag>.dat
+# .dat columns (1 ps averages): step T(K) P(bar) density(g/cm3) pe/atom(eV);  <tag> = <pot>_<P>GPa
+# usage: lmp -in in.eos -var pot sw|nep -var P 0|1|2  [-var rh 0.002 -var rf 0.02 -var rs 0.002]
+variable pot  index sw
+variable P    index 0
+variable rh   index 0.002
+variable rf   index 0.02
+variable rs   index 0.002
+variable seed index 4928
+variable Tlo  equal 300.0
+variable Thi  equal 3500.0
+variable tag  string ${pot}_${P}GPa
+variable tag  string sw_${P}GPa
+variable tag  string sw_1GPa
+variable Pbar equal ${P}*10000.0
+variable Pbar equal 1*10000.0
+variable nh   equal round((${Thi}-${Tlo})/(${rh}*1000))*1000
+variable nh   equal round((3500-${Tlo})/(${rh}*1000))*1000
+variable nh   equal round((3500-300)/(${rh}*1000))*1000
+variable nh   equal round((3500-300)/(0.5*1000))*1000
+variable nf   equal round((${Thi}-${Tlo})/(${rf}*1000))*1000
+variable nf   equal round((3500-${Tlo})/(${rf}*1000))*1000
+variable nf   equal round((3500-300)/(${rf}*1000))*1000
+variable nf   equal round((3500-300)/(1*1000))*1000
+variable ns   equal round((${Thi}-${Tlo})/(${rs}*1000))*1000
+variable ns   equal round((3500-${Tlo})/(${rs}*1000))*1000
+variable ns   equal round((3500-300)/(${rs}*1000))*1000
+variable ns   equal round((3500-300)/(0.5*1000))*1000
+
+# 0) + 1) equilibrate and heat
+units           metal
+boundary        p p p
+atom_style      atomic
+read_data       amorphous.data
+Reading data file ...
+  orthogonal box = (-0.27076508 -0.27076508 -0.27076508) to (43.718765 43.718765 43.718765)
+  2 by 2 by 2 MPI processor grid
+  reading atoms ...
+  4096 atoms
+  reading velocities ...
+  4096 velocities
+  read_data CPU = 0.025 seconds
+variable        out string equil_${tag}
+variable        out string equil_sw_1GPa
+include         setup.mod
+# potential + MD settings, included after read_data / read_restart
+if "${pot} == sw" then "pair_style sw" "pair_coeff * * Si.sw Si"    else "pair_style nep" "pair_coeff * * ../../Si/nep.txt Si"
+pair_style sw
+pair_coeff * * Si.sw Si
+neighbor        1.0 bin
+neigh_modify    every 1 delay 0 check yes
+timestep        0.001
+thermo          10000
+thermo_style    custom step temp press density pe
+thermo_modify   flush yes
+variable        pea equal pe/atoms
+variable        rho equal density
+# 1 ps averages (sample every 10 steps): T, P, density, pe/atom
+fix             avg all ave/time 10 100 1000 c_thermo_temp c_thermo_press v_rho v_pea file ${out}.dat
+fix             avg all ave/time 10 100 1000 c_thermo_temp c_thermo_press v_rho v_pea file equil_sw_1GPa.dat
+velocity        all create ${Tlo} ${seed} mom yes rot yes dist gaussian
+velocity        all create 300 ${seed} mom yes rot yes dist gaussian
+velocity        all create 300 4928 mom yes rot yes dist gaussian
+fix             npt all npt temp ${Tlo} ${Tlo} 0.1 iso ${Pbar} ${Pbar} 1.0
+fix             npt all npt temp 300 ${Tlo} 0.1 iso ${Pbar} ${Pbar} 1.0
+fix             npt all npt temp 300 300 0.1 iso ${Pbar} ${Pbar} 1.0
+fix             npt all npt temp 300 300 0.1 iso 10000 ${Pbar} 1.0
+fix             npt all npt temp 300 300 0.1 iso 10000 10000 1.0
+run             20000
+Neighbor list info ...
+  update: every = 1 steps, delay = 0 steps, check = yes
+  max neighbors/atom: 2000, page size: 100000
+  master list distance cutoff = 4.77118
+  ghost atom cutoff = 4.77118
+  binsize = 2.38559, bins = 19 19 19
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair sw, perpetual
+      attributes: full, newton on
+      pair build: full/bin/atomonly
+      stencil: full/bin/3d
+      bin: standard
+Per MPI rank memory allocation (min/avg/max) = 3.095 | 3.096 | 3.096 Mbytes
+   Step          Temp          Press         Density         PotEng    
+         0   300            4486.9435      2.2441051     -16815.25     
+     10000   296.60713      9663.5937      2.2756508     -16746.679    
+     20000   302.87464      10444.812      2.2772718     -16748.988    
+Loop time of 45.7192 on 8 procs for 20000 steps with 4096 atoms
+
+Performance: 37.796 ns/day, 0.635 hours/ns, 437.453 timesteps/s, 1.792 Matom-step/s
+99.2% CPU use with 8 MPI tasks x 1 OpenMP threads
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 26.765     | 36.46      | 41.629     |  91.5 | 79.75
+Neigh   | 0.47453    | 0.49212    | 0.5168     |   2.0 |  1.08
+Comm    | 1.9723     | 7.1418     | 16.91      | 208.0 | 15.62
+Output  | 0.00012843 | 0.00018166 | 0.00018993 |   0.0 |  0.00
+Modify  | 1.0805     | 1.2833     | 1.3604     |   9.8 |  2.81
+Other   |            | 0.342      |            |       |  0.75
+
+Nlocal:            512 ave         524 max         502 min
+Histogram: 2 1 0 0 0 2 2 0 0 1
+Nghost:           1006 ave        1021 max         991 min
+Histogram: 2 0 0 1 1 1 0 1 0 2
+Neighs:              0 ave           0 max           0 min
+Histogram: 8 0 0 0 0 0 0 0 0 0
+FullNghs:      11416.5 ave       11663 max       11086 min
+Histogram: 1 0 0 1 1 2 1 0 1 1
+
+Total # of neighbors = 91332
+Ave neighs/atom = 22.297852
+Neighbor list builds = 330
+Dangerous builds = 0
+unfix           avg
+variable        out string heat_${tag}
+variable        out string heat_sw_1GPa
+fix             avg all ave/time 10 100 1000 c_thermo_temp c_thermo_press v_rho v_pea file ${out}.dat
+fix             avg all ave/time 10 100 1000 c_thermo_temp c_thermo_press v_rho v_pea file heat_sw_1GPa.dat
+fix             npt all npt temp ${Tlo} ${Thi} 0.1 iso ${Pbar} ${Pbar} 1.0
+fix             npt all npt temp 300 ${Thi} 0.1 iso ${Pbar} ${Pbar} 1.0
+fix             npt all npt temp 300 3500 0.1 iso ${Pbar} ${Pbar} 1.0
+fix             npt all npt temp 300 3500 0.1 iso 10000 ${Pbar} 1.0
+fix             npt all npt temp 300 3500 0.1 iso 10000 10000 1.0
+run             ${nh}
+run             6000
+Per MPI rank memory allocation (min/avg/max) = 3.095 | 3.096 | 3.096 Mbytes
+   Step          Temp          Press         Density         PotEng    
+     20000   302.87464      10444.812      2.2772718     -16748.988    
+     26000   3450.5943      13480.044      2.3635861     -14316.445    
+Loop time of 17.1194 on 8 procs for 6000 steps with 4096 atoms
+
+Performance: 30.281 ns/day, 0.793 hours/ns, 350.480 timesteps/s, 1.436 Matom-step/s
+99.3% CPU use with 8 MPI tasks x 1 OpenMP threads
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 10.048     | 13.615     | 15.198     |  55.5 | 79.53
+Neigh   | 0.51567    | 0.53197    | 0.55142    |   1.6 |  3.11
+Comm    | 0.88347    | 2.4796     | 6.0764     | 131.2 | 14.48
+Output  | 5.4058e-05 | 7.7415e-05 | 8.1024e-05 |   0.0 |  0.00
+Modify  | 0.33098    | 0.39148    | 0.41255    |   5.4 |  2.29
+Other   |            | 0.1013     |            |       |  0.59
+
+Nlocal:            512 ave         521 max         501 min
+Histogram: 2 0 0 0 1 0 2 0 1 2
+Nghost:         1023.5 ave        1039 max        1011 min
+Histogram: 2 1 1 0 0 1 0 1 0 2
+Neighs:              0 ave           0 max           0 min
+Histogram: 8 0 0 0 0 0 0 0 0 0
+FullNghs:        11194 ave       11345 max       11019 min
+Histogram: 2 1 0 0 1 0 0 1 1 2
+
+Total # of neighbors = 89552
+Ave neighs/atom = 21.863281
+Neighbor list builds = 357
+Dangerous builds = 0
+write_restart   melt_${tag}.restart
+write_restart   melt_sw_1GPa.restart
+System init for write_restart ...
+
+# 2) fast cooling from the melt
+clear
+OMP_NUM_THREADS environment is not set. Defaulting to 1 thread.
+  using 1 OpenMP thread(s) per MPI task
+read_restart    melt_${tag}.restart
+read_restart    melt_sw_1GPa.restart
+Reading restart file ...
+  restart file = 30 Sep 2026, LAMMPS = 30 Sep 2026
+  restoring atom style atomic from restart
+  orthogonal box = (0.10627852 0.10627852 0.10627852) to (43.341721 43.341721 43.341721)
+  2 by 2 by 2 MPI processor grid
+  pair style sw stores no restart info
+  4096 atoms
+  read_restart CPU = 0.001 seconds
+variable        out string coolfast_${tag}
+variable        out string coolfast_sw_1GPa
+include         setup.mod
+# potential + MD settings, included after read_data / read_restart
+if "${pot} == sw" then "pair_style sw" "pair_coeff * * Si.sw Si"    else "pair_style nep" "pair_coeff * * ../../Si/nep.txt Si"
+pair_style sw
+pair_coeff * * Si.sw Si
+neighbor        1.0 bin
+neigh_modify    every 1 delay 0 check yes
+timestep        0.001
+thermo          10000
+thermo_style    custom step temp press density pe
+thermo_modify   flush yes
+variable        pea equal pe/atoms
+variable        rho equal density
+# 1 ps averages (sample every 10 steps): T, P, density, pe/atom
+fix             avg all ave/time 10 100 1000 c_thermo_temp c_thermo_press v_rho v_pea file ${out}.dat
+fix             avg all ave/time 10 100 1000 c_thermo_temp c_thermo_press v_rho v_pea file coolfast_sw_1GPa.dat
+fix             npt all npt temp ${Thi} ${Tlo} 0.1 iso ${Pbar} ${Pbar} 1.0
+fix             npt all npt temp 3500 ${Tlo} 0.1 iso ${Pbar} ${Pbar} 1.0
+fix             npt all npt temp 3500 300 0.1 iso ${Pbar} ${Pbar} 1.0
+fix             npt all npt temp 3500 300 0.1 iso 10000 ${Pbar} 1.0
+fix             npt all npt temp 3500 300 0.1 iso 10000 10000 1.0
+Resetting global fix info from restart file:
+  fix style: npt, fix ID: npt
+run             ${nf}
+run             3000
+All restart file global fix info was re-assigned
+Neighbor list info ...
+  update: every = 1 steps, delay = 0 steps, check = yes
+  max neighbors/atom: 2000, page size: 100000
+  master list distance cutoff = 4.77118
+  ghost atom cutoff = 4.77118
+  binsize = 2.38559, bins = 19 19 19
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair sw, perpetual
+      attributes: full, newton on
+      pair build: full/bin/atomonly
+      stencil: full/bin/3d
+      bin: standard
+Per MPI rank memory allocation (min/avg/max) = 3.093 | 3.096 | 3.098 Mbytes
+   Step          Temp          Press         Density         PotEng    
+     26000   3450.5943      13480.044      2.3635861     -14316.445    
+     29000   593.34612      11072.775      2.5545924     -16271.624    
+Loop time of 10.518 on 8 procs for 3000 steps with 4096 atoms
+
+Performance: 24.643 ns/day, 0.974 hours/ns, 285.224 timesteps/s, 1.168 Matom-step/s
+99.2% CPU use with 8 MPI tasks x 1 OpenMP threads
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 6.241      | 8.509      | 9.5978     |  44.6 | 80.90
+Neigh   | 0.27658    | 0.28394    | 0.29378    |   1.0 |  2.70
+Comm    | 0.38566    | 1.4821     | 3.7616     | 107.6 | 14.09
+Output  | 6.0607e-05 | 9.2969e-05 | 9.8143e-05 |   0.0 |  0.00
+Modify  | 0.16599    | 0.19372    | 0.20388    |   3.5 |  1.84
+Other   |            | 0.04918    |            |       |  0.47
+
+Nlocal:            512 ave         522 max         500 min
+Histogram: 1 0 0 0 3 1 0 1 1 1
+Nghost:        1056.38 ave        1063 max        1052 min
+Histogram: 2 0 2 1 1 0 0 0 1 1
+Neighs:              0 ave           0 max           0 min
+Histogram: 8 0 0 0 0 0 0 0 0 0
+FullNghs:      12175.2 ave       12407 max       11902 min
+Histogram: 1 0 0 1 1 2 1 0 1 1
+
+Total # of neighbors = 97402
+Ave neighs/atom = 23.779785
+Neighbor list builds = 196
+Dangerous builds = 0
+write_data      coolfast_${tag}.data
+write_data      coolfast_sw_1GPa.data
+System init for write_data ...
+
+# 3) slow cooling from the melt
+clear
+OMP_NUM_THREADS environment is not set. Defaulting to 1 thread.
+  using 1 OpenMP thread(s) per MPI task
+read_restart    melt_${tag}.restart
+read_restart    melt_sw_1GPa.restart
+Reading restart file ...
+  restart file = 30 Sep 2026, LAMMPS = 30 Sep 2026
+  restoring atom style atomic from restart
+  orthogonal box = (0.10627852 0.10627852 0.10627852) to (43.341721 43.341721 43.341721)
+  2 by 2 by 2 MPI processor grid
+  pair style sw stores no restart info
+  4096 atoms
+  read_restart CPU = 0.001 seconds
+variable        out string coolslow_${tag}
+variable        out string coolslow_sw_1GPa
+include         setup.mod
+# potential + MD settings, included after read_data / read_restart
+if "${pot} == sw" then "pair_style sw" "pair_coeff * * Si.sw Si"    else "pair_style nep" "pair_coeff * * ../../Si/nep.txt Si"
+pair_style sw
+pair_coeff * * Si.sw Si
+neighbor        1.0 bin
+neigh_modify    every 1 delay 0 check yes
+timestep        0.001
+thermo          10000
+thermo_style    custom step temp press density pe
+thermo_modify   flush yes
+variable        pea equal pe/atoms
+variable        rho equal density
+# 1 ps averages (sample every 10 steps): T, P, density, pe/atom
+fix             avg all ave/time 10 100 1000 c_thermo_temp c_thermo_press v_rho v_pea file ${out}.dat
+fix             avg all ave/time 10 100 1000 c_thermo_temp c_thermo_press v_rho v_pea file coolslow_sw_1GPa.dat
+fix             npt all npt temp ${Thi} ${Tlo} 0.1 iso ${Pbar} ${Pbar} 1.0
+fix             npt all npt temp 3500 ${Tlo} 0.1 iso ${Pbar} ${Pbar} 1.0
+fix             npt all npt temp 3500 300 0.1 iso ${Pbar} ${Pbar} 1.0
+fix             npt all npt temp 3500 300 0.1 iso 10000 ${Pbar} 1.0
+fix             npt all npt temp 3500 300 0.1 iso 10000 10000 1.0
+Resetting global fix info from restart file:
+  fix style: npt, fix ID: npt
+run             ${ns}
+run             6000
+All restart file global fix info was re-assigned
+Neighbor list info ...
+  update: every = 1 steps, delay = 0 steps, check = yes
+  max neighbors/atom: 2000, page size: 100000
+  master list distance cutoff = 4.77118
+  ghost atom cutoff = 4.77118
+  binsize = 2.38559, bins = 19 19 19
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair sw, perpetual
+      attributes: full, newton on
+      pair build: full/bin/atomonly
+      stencil: full/bin/3d
+      bin: standard
+Per MPI rank memory allocation (min/avg/max) = 3.093 | 3.096 | 3.098 Mbytes
+   Step          Temp          Press         Density         PotEng    
+     26000   3450.5943      13480.044      2.3635861     -14316.445    
+     30000   1450.7731      6872.7555      2.5104133     -15626.742    
+     32000   426.9694       8487.7547      2.5546654     -16440.136    
+Loop time of 21.3179 on 8 procs for 6000 steps with 4096 atoms
+
+Performance: 24.318 ns/day, 0.987 hours/ns, 281.454 timesteps/s, 1.153 Matom-step/s
+99.3% CPU use with 8 MPI tasks x 1 OpenMP threads
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 12.327     | 17.001     | 19.624     |  66.0 | 79.75
+Neigh   | 0.51739    | 0.53652    | 0.55836    |   1.9 |  2.52
+Comm    | 0.6675     | 3.3033     | 8.0162     | 150.7 | 15.50
+Output  | 0.00012525 | 0.000175   | 0.00018282 |   0.0 |  0.00
+Modify  | 0.31963    | 0.38014    | 0.40458    |   5.0 |  1.78
+Other   |            | 0.09661    |            |       |  0.45
+
+Nlocal:            512 ave         516 max         503 min
+Histogram: 1 0 0 0 0 0 3 1 1 2
+Nghost:        1061.88 ave        1070 max        1052 min
+Histogram: 2 0 0 1 0 1 0 1 2 1
+Neighs:              0 ave           0 max           0 min
+Histogram: 8 0 0 0 0 0 0 0 0 0
+FullNghs:      12241.2 ave       12324 max       12129 min
+Histogram: 1 1 0 1 0 1 0 2 1 1
+
+Total # of neighbors = 97930
+Ave neighs/atom = 23.908691
+Neighbor list builds = 373
+Dangerous builds = 0
+write_data      coolslow_${tag}.data
+write_data      coolslow_sw_1GPa.data
+System init for write_data ...
+Total wall time: 0:01:34

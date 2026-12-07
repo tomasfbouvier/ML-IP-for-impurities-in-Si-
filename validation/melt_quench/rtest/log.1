@@ -1,0 +1,198 @@
+LAMMPS (30 Sep 2026 - Update 1)
+OMP_NUM_THREADS environment is not set. Defaulting to 1 thread.
+  using 1 OpenMP thread(s) per MPI task
+# Restartable melt-quench of the Si NEP (Si/nep.txt), for chains of short jobs (e.g. 15-min test partition).
+#   fresh (restart = none): diamond n x n x n cells -> NVT 30000 K 5000 steps -> NVT 3000 K 5000 steps (steps 0-10000)
+#   cooling: NPT 3000 K -> 1 K, P = 0, from step 10000 to 10000 + ncool. The target T is ramped on the absolute
+#   timestep (run ... upto start/stop), so the ramp is continuous over any number of jobs.
+#   Each job stops cleanly at the timer timeout and writes restart.<step>; the next job continues from it.
+# usage: lmp -in in.mq_restart -var restart none|restart.<step> [-var n 8] [-var ncool 3000000] [-var tlimit 00:13:30]
+variable restart index none
+variable n       index 8
+variable ncool   index 3000000
+variable tlimit  index 00:13:30
+variable seed    index 12345
+variable s0      equal 10000                     # first cooling step
+variable send    equal ${s0}+${ncool}            # last cooling step
+variable send    equal 10000+${ncool}            
+variable send    equal 10000+40000            
+
+units           metal
+boundary        p p p
+variable hasr    equal is_file(${restart})       # 0 for restart = none -> fresh start
+variable hasr    equal is_file(none)       
+if "${hasr} == 0" then "jump SELF fresh" else "jump SELF cont"
+jump SELF fresh
+lattice         diamond 5.431
+Lattice spacing in x,y,z = 5.431 5.431 5.431
+region          box block 0 ${n} 0 ${n} 0 ${n}
+region          box block 0 2 0 ${n} 0 ${n}
+region          box block 0 2 0 2 0 ${n}
+region          box block 0 2 0 2 0 2
+create_box      1 box
+Created orthogonal box = (0 0 0) to (10.862 10.862 10.862)
+  1 by 2 by 2 MPI processor grid
+create_atoms    1 box
+Created 64 atoms
+  using lattice units in orthogonal box = (0 0 0) to (10.862 10.862 10.862)
+  create_atoms CPU = 0.000 seconds
+mass            1 28.0855
+jump SELF setup
+pair_style      nep
+pair_coeff      * * nep.txt Si
+neighbor        1.0 bin
+neigh_modify    every 1 delay 0 check yes
+timestep        0.0005
+thermo          1000
+thermo_style    custom step temp pe ke press vol density
+thermo_modify   flush yes
+dump            traj all custom 10000 traj.dump id type x y z
+dump_modify     traj sort id append yes
+if "${hasr} == 1" then "jump SELF cool"
+
+# 1) randomise, 2) liquid at 3000 K
+velocity        all create 30000.0 ${seed} mom yes rot yes dist gaussian
+velocity        all create 30000.0 12345 mom yes rot yes dist gaussian
+fix             nvt all nvt temp 30000.0 30000.0 0.05
+run             5000
+Neighbor list info ...
+  update: every = 1 steps, delay = 0 steps, check = yes
+  max neighbors/atom: 2000, page size: 100000
+  master list distance cutoff = 6
+  ghost atom cutoff = 6
+  binsize = 3, bins = 4 4 4
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair nep, perpetual
+      attributes: full, newton on
+      pair build: full/bin/atomonly
+      stencil: full/bin/3d
+      bin: standard
+Per MPI rank memory allocation (min/avg/max) = 3.092 | 3.092 | 3.092 Mbytes
+   Step          Temp          PotEng         KinEng         Press          Volume        Density    
+         0   30000         -347.15848      244.30167      223319.01      1281.5318      2.329066     
+      1000   28630.106     -249.14533      233.14609      386370.67      1281.5318      2.329066     
+      2000   29226.63      -260.19043      238.00382      356175.84      1281.5318      2.329066     
+      3000   30255.786     -240.64881      246.38464      421333.78      1281.5318      2.329066     
+      4000   28141.408     -254.33192      229.16644      352320.13      1281.5318      2.329066     
+      5000   29919.204     -255.49562      243.64372      374281.24      1281.5318      2.329066     
+Loop time of 4.47889 on 4 procs for 5000 steps with 64 atoms
+
+Performance: 48.226 ns/day, 0.498 hours/ns, 1116.349 timesteps/s, 71.446 katom-step/s
+99.9% CPU use with 4 MPI tasks x 1 OpenMP threads
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 2.3648     | 3.1718     | 3.9901     |  44.0 | 70.82
+Neigh   | 0.016171   | 0.01766    | 0.018797   |   0.9 |  0.39
+Comm    | 0.44855    | 1.2685     | 2.0779     |  69.8 | 28.32
+Output  | 9.917e-05  | 0.00013447 | 0.00023843 |   0.0 |  0.00
+Modify  | 0.012236   | 0.012738   | 0.013129   |   0.3 |  0.28
+Other   |            | 0.008068   |            |       |  0.18
+
+Nlocal:             16 ave          18 max          15 min
+Histogram: 2 0 0 1 0 0 0 0 0 1
+Nghost:         335.75 ave         343 max         326 min
+Histogram: 1 0 0 0 0 1 0 1 0 1
+Neighs:              0 ave           0 max           0 min
+Histogram: 4 0 0 0 0 0 0 0 0 0
+FullNghs:          700 ave         803 max         640 min
+Histogram: 1 0 2 0 0 0 0 0 0 1
+
+Total # of neighbors = 2800
+Ave neighs/atom = 43.75
+Neighbor list builds = 468
+Dangerous builds = 0
+fix             nvt all nvt temp 3000.0 3000.0 0.05
+run             5000
+Per MPI rank memory allocation (min/avg/max) = 4.344 | 4.344 | 4.344 Mbytes
+   Step          Temp          PotEng         KinEng         Press          Volume        Density    
+      5000   29919.204     -255.49562      243.64372      374281.24      1281.5318      2.329066     
+      6000   2614.1952     -298.02408      21.288409      2420.703       1281.5318      2.329066     
+      7000   2925.1812     -300.05036      23.820889     -1565.0625      1281.5318      2.329066     
+      8000   2879.255      -295.86806      23.446894      25948.55       1281.5318      2.329066     
+      9000   3422.9307     -297.65881      27.874256      21896.019      1281.5318      2.329066     
+     10000   2646.0869     -298.80352      21.548115     -8417.4331      1281.5318      2.329066     
+Loop time of 6.77825 on 4 procs for 5000 steps with 64 atoms
+
+Performance: 31.867 ns/day, 0.753 hours/ns, 737.654 timesteps/s, 47.210 katom-step/s
+100.0% CPU use with 4 MPI tasks x 1 OpenMP threads
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 4.019      | 5.079      | 6.174      |  43.7 | 74.93
+Neigh   | 0.0096619  | 0.0099312  | 0.010049   |   0.2 |  0.15
+Comm    | 0.55856    | 1.6543     | 2.7148     |  76.6 | 24.41
+Output  | 0.00028612 | 0.00033442 | 0.00047147 |   0.0 |  0.00
+Modify  | 0.021585   | 0.022002   | 0.022581   |   0.3 |  0.32
+Other   |            | 0.01264    |            |       |  0.19
+
+Nlocal:             16 ave          19 max          12 min
+Histogram: 1 0 0 0 0 1 0 1 0 1
+Nghost:            323 ave         333 max         307 min
+Histogram: 1 0 0 0 0 1 0 0 1 1
+Neighs:              0 ave           0 max           0 min
+Histogram: 4 0 0 0 0 0 0 0 0 0
+FullNghs:          716 ave         855 max         531 min
+Histogram: 1 0 0 0 0 1 0 1 0 1
+
+Total # of neighbors = 2864
+Ave neighs/atom = 44.75
+Neighbor list builds = 158
+Dangerous builds = 0
+unfix           nvt
+write_data      after_3000K.data
+System init for write_data ...
+
+# 3) cooling (continues across jobs)
+label cool
+timer           timeout ${tlimit} every 100     # only the cooling is cut; counts from here
+timer           timeout 00:00:05 every 100     
+New timer settings: style=normal  mode=nosync  timeout=00:00:05
+fix             npt all npt temp 3000.0 1.0 0.05 iso 0.0 0.0 0.5
+run             ${send} upto start ${s0} stop ${send}
+run             50000 upto start ${s0} stop ${send}
+run             50000 upto start 10000 stop ${send}
+run             50000 upto start 10000 stop 50000
+Per MPI rank memory allocation (min/avg/max) = 4.344 | 4.344 | 4.345 Mbytes
+   Step          Temp          PotEng         KinEng         Press          Volume        Density    
+     10000   2646.0869     -298.80352      21.548115     -8417.4331      1281.5318      2.329066     
+     11000   2848.973      -294.11165      23.200296      8259.5726      1362.6641      2.1903946    
+     12000   2539.0593     -297.64409      20.676548     -30776.018      1368.7408      2.1806702    
+     13000   3302.2963     -295.01209      26.891884     -4282.6196      1366.6442      2.1840155    
+WARNING: Wall time limit reached (src/timer.cpp:200)
+Loop time of 5.04795 on 4 procs for 3700 steps with 64 atoms
+
+Performance: 31.664 ns/day, 0.758 hours/ns, 732.971 timesteps/s, 46.910 katom-step/s
+99.8% CPU use with 4 MPI tasks x 1 OpenMP threads
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 2.8724     | 3.6948     | 4.5432     |  41.1 | 73.19
+Neigh   | 0.0072022  | 0.0073152  | 0.0074196  |   0.1 |  0.14
+Comm    | 0.4269     | 1.2751     | 2.0981     |  70.0 | 25.26
+Output  | 7.6507e-05 | 0.00011056 | 0.00021109 |   0.0 |  0.00
+Modify  | 0.050295   | 0.053889   | 0.057705   |   1.5 |  1.07
+Other   |            | 0.01669    |            |       |  0.33
+
+Nlocal:             16 ave          16 max          16 min
+Histogram: 4 0 0 0 0 0 0 0 0 0
+Nghost:          337.5 ave         348 max         330 min
+Histogram: 1 1 0 0 0 1 0 0 0 1
+Neighs:              0 ave           0 max           0 min
+Histogram: 4 0 0 0 0 0 0 0 0 0
+FullNghs:        712.5 ave         719 max         707 min
+Histogram: 1 0 0 1 0 1 0 0 0 1
+
+Total # of neighbors = 2850
+Ave neighs/atom = 44.53125
+Neighbor list builds = 115
+Dangerous builds = 0
+write_restart   restart.*
+System init for write_restart ...
+if "$(step) < ${send}" then "print 'timeout at step $(step) of ${send}, T target ramping; resubmit to continue'" "quit"
+print 'timeout at step $(step) of ${send}, T target ramping; resubmit to continue'
+timeout at step 13700 of 50000, T target ramping; resubmit to continue
+quit

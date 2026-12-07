@@ -1,0 +1,119 @@
+# Impurity segregation at a growing (001) crystal/liquid interface (comparison: k' of White et al., JAP 51, 738 (1980)).
+# lmp -in in.seg -var pot sw|nep -var X P|Sb|Bi|X -var T <growth T> [-var seed 1 -var nx 8 -var nz 100 ...]
+#   Si-Si: pot nep (production) or sw (cheap test, Si.sw); Si-X, X-X: patch eam/fs + tabgap of X (pot.mod).
+#   pot toy: toy SiX.sw (X = scaled Si), no patch.
+# 1) diamond nx*nx*nz along [001], NPT at T -> mean box and crystal pe/atom
+# 2) middle fraction fcr kept crystalline (frozen); rest melted at Tmelt with xconc of its atoms turned into X, cooled to T
+# 3) everything released, NP_zT at T: both interfaces grow until the liquid is used up.
+# Output (tag = <pot>_<X>_<T>K_s<seed>): grow_<tag>.dat (step T P lz pe Ncryst), X_<tag>.dump (X atoms every 0.5 ps),
+#   snap_<tag>.dump (all atoms every 100 ps), info_<tag>.txt (N, NX, A, crystal density, pe threshold), final_<tag>.data.
+# Per-atom crystallinity: pe/atom averaged over 0.5 ps below the midpoint of crystal and liquid pe at T.
+
+variable pot    index sw
+variable X      index X
+variable T      index 1550
+variable seed   index 1
+variable nx     index 3
+variable nz     index 10
+variable fcr    index 0.2
+variable xconc  index 0.001
+variable Tmelt  index 3000
+variable tcry   index 20000      # steps (fs) of crystal NPT (half of it averaged)
+variable tmelt  index 20000
+variable tcool  index 20000
+variable tgrow  index 6000000    # max growth steps; stops earlier when the crystal fraction is > 0.98 or < 0.02
+variable snapevery index 100000  # steps between full snapshots in the growth stage (multiple of 500)
+variable tag    string ${pot}_${X}_${T}K_s${seed}
+
+units metal
+boundary p p p
+atom_style atomic
+if "${pot} == sw || ${pot} == toy" then "variable a0 equal 5.431" else "variable a0 equal 5.469"
+lattice diamond ${a0}
+region box block 0 ${nx} 0 ${nx} 0 ${nz}
+create_box 2 box
+create_atoms 1 box
+include pot.mod
+neighbor 1.0 bin
+neigh_modify every 1 delay 0 check yes
+timestep 0.001
+compute pe all pe/atom
+thermo 10
+thermo_style custom step temp press lx ly lz pe
+
+# ---- 1) crystal at T
+
+###
+
+dump dp all custom 5000 dumb_dump.dump id type x y z
+
+####
+
+velocity all create $(2*v_T) ${seed} mom yes rot yes dist gaussian
+fix 1 all npt temp ${T} ${T} 0.1 aniso 0 0 1.0
+run $(v_tcry/2)
+variable vlx equal lx
+variable vly equal ly
+variable vlz equal lz
+variable vpe equal pe
+fix av all ave/time 10 $(v_tcry/20) $(v_tcry/2) v_vlx v_vly v_vlz v_vpe
+run $(v_tcry/2)
+variable lxa equal f_av[1]
+variable lya equal f_av[2]
+variable lza equal f_av[3]
+variable pec equal f_av[4]/atoms
+variable pec0 equal ${pec}
+variable ncry equal atoms/(${lxa}*${lya}*${lza})
+change_box all x final $(xlo) $(xlo+v_lxa) y final $(ylo) $(ylo+v_lya) z final $(zlo) $(zlo+v_lza) remap units box
+unfix av
+unfix 1
+
+# ---- 2) melt all but the middle slab, put X in the liquid
+region cr block INF INF INF INF $(zlo+0.5*(1-v_fcr)*lz) $(zlo+0.5*(1+v_fcr)*lz) units box
+group crys region cr
+group liq subtract all crys
+variable NX equal round(${xconc}*count(liq))
+set group liq type/subset 2 $(v_NX) ${seed}
+group X type 2
+velocity crys set 0 0 0
+velocity liq create ${Tmelt} $(v_seed+1) mom yes rot no dist gaussian
+fix fz crys setforce 0 0 0
+dump dp all custom 5000 prep_${tag}.dump id type x y z
+dump_modify dp sort id
+fix 1 liq npt temp ${Tmelt} ${Tmelt} 0.1 z 0 0 1.0 dilate liq
+run ${tmelt}
+unfix 1
+fix 1 liq npt temp ${Tmelt} ${T} 0.1 z 0 0 1.0 dilate liq
+run ${tcool}
+compute pel liq reduce ave c_pe
+fix al all ave/time 10 100 1000 c_pel
+run 1000
+variable pel0 equal $(f_al)
+variable thr equal 0.5*(${pec0}+${pel0})
+unfix al
+unfix 1
+unfix fz
+undump dp
+print "N $(atoms) NX $(v_NX) A $(lx*ly) ncryst ${ncry} pe_cryst ${pec0} pe_liq ${pel0} thr ${thr} Ncryst0 $(count(crys)) lz0 $(lz)" file info_${tag}.txt
+
+# ---- 3) growth
+reset_timestep 0
+velocity crys create ${T} $(v_seed+2) mom no rot no dist gaussian
+fix 1 all npt temp ${T} ${T} 0.1 z 0 0 1.0
+fix mom all momentum 1000 linear 1 1 1
+fix ap all ave/atom 1 500 500 c_pe
+variable iscr atom f_ap<${thr}
+compute ncr all reduce sum v_iscr
+group cr dynamic all var iscr every 500
+compute nncr all coord/atom cutoff 4.0 group cr
+compute nn all coord/atom cutoff 4.0
+variable fc equal c_ncr/atoms
+variable stop equal (v_fc>0.98)||(v_fc<0.02)
+fix out all ave/time 500 1 500 c_thermo_temp c_thermo_press v_fc c_ncr v_vlz v_vpe file grow_${tag}.dat
+dump dx X custom 100 X_${tag}.dump id type xu yu zu c_nncr c_nn f_ap
+dump ds all custom ${snapevery} snap_${tag}.dump id type x y z f_ap v_iscr
+dump_modify ds sort id
+fix halt all halt 500 v_stop > 0.5 error continue
+thermo_style custom step temp press lz pe v_fc
+run ${tgrow}
+write_data final_${tag}.data

@@ -1,0 +1,70 @@
+LAMMPS (30 Sep 2026 - Update 1)
+OMP_NUM_THREADS environment is not set. Defaulting to 1 thread.
+  using 1 OpenMP thread(s) per MPI task
+# Impurity segregation at a growing (001) crystal/liquid interface (comparison: k' of White et al., JAP 51, 738 (1980)).
+# lmp -in in.seg -var pot sw|nep -var X P|Sb|Bi|X -var T <growth T> [-var seed 1 -var nx 8 -var nz 100 ...]
+#   Si-Si: pot nep (production) or sw (cheap test, Si.sw); Si-X, X-X: patch eam/fs + tabgap of X (pot.mod).
+#   pot toy: toy SiX.sw (X = scaled Si), no patch.
+# 1) diamond nx*nx*nz along [001], NPT at T -> mean box and crystal pe/atom
+# 2) middle fraction fcr kept crystalline (frozen); rest melted at Tmelt with xconc of its atoms turned into X, cooled to T
+# 3) everything released, NP_zT at T: both interfaces grow until the liquid is used up.
+# Output (tag = <pot>_<X>_<T>K_s<seed>): grow_<tag>.dat (step T P lz pe Ncryst), X_<tag>.dump (X atoms every 0.5 ps),
+#   snap_<tag>.dump (all atoms every 100 ps), info_<tag>.txt (N, NX, A, crystal density, pe threshold), final_<tag>.data.
+# Per-atom crystallinity: pe/atom averaged over 0.5 ps below the midpoint of crystal and liquid pe at T.
+
+variable pot    index sw
+variable X      index X
+variable T      index 1550
+variable seed   index 1
+variable nx     index 8
+variable nz     index 100
+variable fcr    index 0.2
+variable xconc  index 0.001
+variable Tmelt  index 3000
+variable tcry   index 20000      # steps (fs) of crystal NPT (half of it averaged)
+variable tmelt  index 20000
+variable tcool  index 20000
+variable tgrow  index 6000000    # max growth steps; stops earlier when the crystal fraction is > 0.98 or < 0.02
+variable snapevery index 100000  # steps between full snapshots in the growth stage (multiple of 500)
+variable tag    string ${pot}_${X}_${T}K_s${seed}
+variable tag    string sw_${X}_${T}K_s${seed}
+variable tag    string sw_Bi_${T}K_s${seed}
+variable tag    string sw_Bi_1600K_s${seed}
+variable tag    string sw_Bi_1600K_s1
+
+units metal
+boundary p p p
+atom_style atomic
+if "${pot} == sw || ${pot} == toy" then "variable a0 equal 5.431" else "variable a0 equal 5.469"
+variable a0 equal 5.431
+lattice diamond ${a0}
+lattice diamond 5.431
+Lattice spacing in x,y,z = 5.431 5.431 5.431
+region box block 0 ${nx} 0 ${nx} 0 ${nz}
+region box block 0 6 0 ${nx} 0 ${nz}
+region box block 0 6 0 6 0 ${nz}
+region box block 0 6 0 6 0 60
+create_box 2 box
+Created orthogonal box = (0 0 0) to (32.586 32.586 325.86)
+  1 by 1 by 10 MPI processor grid
+create_atoms 1 box
+Created 17280 atoms
+  using lattice units in orthogonal box = (0 0 0) to (32.586 32.586 325.86)
+  create_atoms CPU = 0.003 seconds
+include pot.mod
+# type 1 = Si, type 2 = X.  Si-Si from ${pot}: nep (production) or sw (cheap test); Si-X and X-X from the patch
+# eam/fs + tabgap, exactly as in all validation tests (validation/CLAUDE.md). Si-Si in the patch is zero, X is NULL for the Si potential.
+# pot toy: toy SW impurity SiX.sw instead of the patch. Potential files via ${potdir} (default ../..).
+variable potdir index ../..
+mass 1 28.0855
+if "${pot} == toy" then   "pair_style sw"   "pair_coeff * * SiX.sw Si X" elif "${pot} == sw"   "pair_style hybrid/overlay eam/fs tabgap sw"   "pair_coeff * * eam/fs ${potdir}/${X}/${X}-Si.eam.fs Si ${X}"   "pair_coeff * * tabgap ${potdir}/${X}/${X}-Si.tabgap Si ${X} no yes"   "pair_coeff * * sw Si.sw Si NULL" else   "pair_style hybrid/overlay eam/fs tabgap nep"   "pair_coeff * * eam/fs ${potdir}/${X}/${X}-Si.eam.fs Si ${X}"   "pair_coeff * * tabgap ${potdir}/${X}/${X}-Si.tabgap Si ${X} no yes"   "pair_coeff * * nep ${potdir}/Si/nep.txt Si NULL"
+pair_style hybrid/overlay eam/fs tabgap sw
+pair_coeff * * eam/fs ${potdir}/${X}/${X}-Si.eam.fs Si ${X}
+pair_coeff * * eam/fs ../../../${X}/${X}-Si.eam.fs Si ${X}
+pair_coeff * * eam/fs ../../../Bi/${X}-Si.eam.fs Si ${X}
+pair_coeff * * eam/fs ../../../Bi/Bi-Si.eam.fs Si ${X}
+pair_coeff * * eam/fs ../../../Bi/Bi-Si.eam.fs Si Bi
+Reading eam/fs potential file ../../../Bi/Bi-Si.eam.fs with DATE: 2026-11-10
+pair_coeff * * tabgap ${potdir}/${X}/${X}-Si.tabgap Si ${X} no yes
+pair_coeff * * tabgap ../../../${X}/${X}-Si.tabgap Si ${X} no yes
+pair_c

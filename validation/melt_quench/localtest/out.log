@@ -1,0 +1,171 @@
+LAMMPS (30 Sep 2026 - Update 1)
+OMP_NUM_THREADS environment is not set. Defaulting to 1 thread.
+  using 1 OpenMP thread(s) per MPI task
+Lattice spacing in x,y,z = 5.431 5.431 5.431
+Created orthogonal box = (0 0 0) to (21.724 21.724 21.724)
+  1 by 2 by 2 MPI processor grid
+Created 512 atoms
+  using lattice units in orthogonal box = (0 0 0) to (21.724 21.724 21.724)
+  create_atoms CPU = 0.001 seconds
+Use the nep model with 1 atom type.
+    type 0 (Si with Z = 14) has cutoffs (5 A, 5 A).
+    has flexible ZBL.
+    n_max_radial = 12.
+    n_max_angular = 8.
+    basis_size_radial = 12.
+    basis_size_angular = 12.
+    l_max_3body = 4.
+    has_q_222 = 1.
+    has_q_1111 = 0.
+    has_q_112 = 0.
+    has_q_123 = 0.
+    has_q_233 = 0.
+    has_q_134 = 0.
+    ANN = 58-50-1.
+    number of neural network parameters = 3001.
+    number of descriptor parameters = 286.
+    total number of parameters = 3287.
+Neighbor list info ...
+  update: every = 1 steps, delay = 0 steps, check = yes
+  max neighbors/atom: 2000, page size: 100000
+  master list distance cutoff = 6
+  ghost atom cutoff = 6
+  binsize = 3, bins = 8 8 8
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair nep, perpetual
+      attributes: full, newton on
+      pair build: full/bin/atomonly
+      stencil: full/bin/3d
+      bin: standard
+Setting up Verlet run ...
+  Unit style    : metal
+  Current step  : 0
+  Time step     : 0.0005
+Per MPI rank memory allocation (min/avg/max) = 3.106 | 3.106 | 3.106 Mbytes
+   Step          Temp          PotEng         KinEng         Press          Volume        Density    
+         0   30000         -2777.2678      1981.558       226147.04      10252.255      2.329066     
+       500   29750.341     -1872.3284      1965.0676      446986.73      10252.255      2.329066     
+      1000   29944.471     -1888.1171      1977.8903      437141.19      10252.255      2.329066     
+      1500   30081.979     -1956.4597      1986.9729      416135.67      10252.255      2.329066     
+      2000   29413.235     -1905.6897      1942.8011      428096.71      10252.255      2.329066     
+      2500   28912.35      -1923.3488      1909.7166      423205.67      10252.255      2.329066     
+      3000   29668.062     -1975.8178      1959.6329      404315.06      10252.255      2.329066     
+      3500   27982.248     -1931.0734      1848.2816      411207.62      10252.255      2.329066     
+      4000   29105.347     -1978.5381      1922.4645      393673.5       10252.255      2.329066     
+      4500   28785.328     -1908.6785      1901.3266      432027.63      10252.255      2.329066     
+      5000   28739.647     -1976.0838      1898.3093      402688.79      10252.255      2.329066     
+Loop time of 51.7378 on 4 procs for 5000 steps with 512 atoms
+
+Performance: 4.175 ns/day, 5.749 hours/ns, 96.641 timesteps/s, 49.480 katom-step/s
+99.7% CPU use with 4 MPI tasks x 1 OpenMP threads
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 33.127     | 41.259     | 49.546     | 124.6 | 79.75
+Neigh   | 0.25226    | 0.25308    | 0.25406    |   0.1 |  0.49
+Comm    | 1.8246     | 10.115     | 18.25      | 251.8 | 19.55
+Output  | 0.0019544  | 0.0021771  | 0.00247    |   0.4 |  0.00
+Modify  | 0.06916    | 0.070076   | 0.070906   |   0.3 |  0.14
+Other   |            | 0.03833    |            |       |  0.07
+
+Nlocal:            128 ave         134 max         121 min
+Histogram: 1 0 0 0 0 1 1 0 0 1
+Nghost:         742.75 ave         749 max         729 min
+Histogram: 1 0 0 0 0 0 0 0 1 2
+Neighs:              0 ave           0 max           0 min
+Histogram: 4 0 0 0 0 0 0 0 0 0
+FullNghs:         5682 ave        6080 max        5308 min
+Histogram: 1 0 0 1 0 1 0 0 0 1
+
+Total # of neighbors = 22728
+Ave neighs/atom = 44.390625
+Neighbor list builds = 556
+Dangerous builds = 0
+System init for write_data ...
+Setting up Verlet run ...
+  Unit style    : metal
+  Current step  : 5000
+  Time step     : 0.0005
+Per MPI rank memory allocation (min/avg/max) = 4.369 | 4.369 | 4.369 Mbytes
+   Step          Temp          PotEng         KinEng         Press          Volume        Density    
+      5000   28739.647     -1976.0838      1898.3093      402688.79      10252.255      2.329066     
+      5500   2580.8557     -2392.5812      170.47051     -235.95167      10252.255      2.329066     
+      6000   2745.2551     -2386.7332      181.32941      12544.757      10252.255      2.329066     
+      6500   2880.3906     -2387.6867      190.25537      11743.926      10252.255      2.329066     
+      7000   2847.3179     -2374.4085      188.07085      15337.512      10252.255      2.329066     
+      7500   2997.787      -2375.6167      198.00963      10987.401      10252.255      2.329066     
+      8000   3039.8216     -2378.3773      200.7861       16763.227      10252.255      2.329066     
+      8500   3094.3234     -2377.5017      204.38605      10142.25       10252.255      2.329066     
+      9000   2947.4927     -2375.564       194.68759      18461.279      10252.255      2.329066     
+      9500   2877.9017     -2371.7357      190.09097      15934.211      10252.255      2.329066     
+     10000   2843.2121     -2374.8179      187.79966      15333.619      10252.255      2.329066     
+Loop time of 51.8291 on 4 procs for 5000 steps with 512 atoms
+
+Performance: 4.168 ns/day, 5.759 hours/ns, 96.471 timesteps/s, 49.393 katom-step/s
+99.7% CPU use with 4 MPI tasks x 1 OpenMP threads
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 33.146     | 41.565     | 50.617     | 127.8 | 80.20
+Neigh   | 0.086863   | 0.088162   | 0.088777   |   0.3 |  0.17
+Comm    | 1.0214     | 10.075     | 18.498     | 259.6 | 19.44
+Output  | 0.0019257  | 0.0021482  | 0.0024468  |   0.4 |  0.00
+Modify  | 0.06351    | 0.065078   | 0.066386   |   0.5 |  0.13
+Other   |            | 0.03306    |            |       |  0.06
+
+Nlocal:            128 ave         132 max         121 min
+Histogram: 1 0 0 0 0 0 0 1 1 1
+Nghost:          746.5 ave         754 max         739 min
+Histogram: 1 0 0 0 1 0 1 0 0 1
+Neighs:              0 ave           0 max           0 min
+Histogram: 4 0 0 0 0 0 0 0 0 0
+FullNghs:       5649.5 ave        5857 max        5323 min
+Histogram: 1 0 0 0 0 1 0 0 0 2
+
+Total # of neighbors = 22598
+Ave neighs/atom = 44.136719
+Neighbor list builds = 190
+Dangerous builds = 0
+System init for write_data ...
+Setting up Verlet run ...
+  Unit style    : metal
+  Current step  : 10000
+  Time step     : 0.0005
+Per MPI rank memory allocation (min/avg/max) = 4.369 | 4.369 | 4.369 Mbytes
+   Step          Temp          PotEng         KinEng         Press          Volume        Density    
+     10000   2843.2121     -2374.8179      187.79966      15333.619      10252.255      2.329066     
+     10500   1963.8105     -2401.9914      129.71348     -7600.434       10610.581      2.2504118    
+     11000   466.20139     -2514.8522      30.793503     -5043.8611      9476.4563      2.519737     
+Loop time of 10.113 on 4 procs for 1000 steps with 512 atoms
+
+Performance: 4.272 ns/day, 5.618 hours/ns, 98.883 timesteps/s, 50.628 katom-step/s
+99.7% CPU use with 4 MPI tasks x 1 OpenMP threads
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 6.1518     | 8.1828     | 9.9463     |  59.4 | 80.91
+Neigh   | 0.013192   | 0.013491   | 0.014099   |   0.3 |  0.13
+Comm    | 0.11496    | 1.8786     | 3.9102     | 124.0 | 18.58
+Output  | 0.00032696 | 0.00036863 | 0.00042023 |   0.0 |  0.00
+Modify  | 0.028201   | 0.029655   | 0.031098   |   0.8 |  0.29
+Other   |            | 0.008057   |            |       |  0.08
+
+Nlocal:            128 ave         134 max         123 min
+Histogram: 1 0 0 1 1 0 0 0 0 1
+Nghost:          774.5 ave         783 max         764 min
+Histogram: 1 0 1 0 0 0 0 0 0 2
+Neighs:              0 ave           0 max           0 min
+Histogram: 4 0 0 0 0 0 0 0 0 0
+FullNghs:       6146.5 ave        6426 max        5728 min
+Histogram: 1 0 0 0 0 0 1 1 0 1
+
+Total # of neighbors = 24586
+Ave neighs/atom = 48.019531
+Neighbor list builds = 29
+Dangerous builds = 0
+System init for write_data ...
+final: pe/atom = -4.9118207489934864185 eV  density = 2.5197370072657019335 g/cm3
+Total wall time: 0:01:53

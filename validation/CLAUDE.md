@@ -18,7 +18,7 @@ one test, run with LAMMPS; figures are assembled in Inkscape (SVG) and exported 
 - Si–Si in eam/fs + tabgap is exactly zero (checked 2026-11-17: pure-Si energies identical with
   bare NEP and with the hybrid using P, Sb or Bi files). So a pure-Si run with bare
   `pair_style nep` is equivalent to the hybrid.
-- `../X/` also holds `*_old`, `*_new`, `*_good`, `*_newest` variants; the un-suffixed files are the current ones.
+- `../X/` holds only the current potential files (the `*_old/_new/_good/_newest` variants were removed 2026-12-03; the eam.fs variants are in git history, the .tabgap ones were never tracked and are gone).
 - Usual pattern: input takes `-var X P|Sb|Bi|Si`, e.g. `lmp -in in.displace -var X Sb -var dir 1`.
 
 ## NEP file format / LAMMPS build (important)
@@ -74,7 +74,23 @@ one test, run with LAMMPS; figures are assembled in Inkscape (SVG) and exported 
 - Potential is in `potential.mod` (included by both inputs): X = Si → bare NEP on both types, else the hybrid.
 - `old_9images/`: earlier results with 9 images. `interstitial_jump.svg` is an older hand-made figure.
 
+## vacancy_jump/
+
+- `dft_calculations/<X>_<from>_<to>/`: DFT (VASP via ASE) CI-NEB barriers, one subdir per species and jump, same layout;
+  see `dft_calculations/README.md` (settings, results table). P 0NN->1NN: 1.274 eV (2026-12-06). Old name `dft_neb/`.
+
 ## General notes
 
 - Use the OVITO MCP to inspect atomistic output visually.
 - Many dirs contain scratch files (`jjj`, `kkk.*`, `min`, `dsad.xyz`, …); don't assume they're current.
+
+## EOS_amorphous/
+
+- qEOS of a-Si after Vazquez & Djurabekova, PRMaterials 5, 065603 (2021) (PDFs in the dir): `in.eos` (+ `setup.mod`, `Si.sw`),
+  `lmp -in in.eos -var pot sw|nep -var P 0|1|2 [-var nepfile ...]`. NPT at P: 300 K 20 ps on `amorphous.data` (NEP melt-quench,
+  4096 atoms) → heat 300→3500 K at 0.002 K/fs → from the melt restart, cool at 0.02 and at 0.002 K/fs. Roihu: `run_roihu.sh`
+  (job 3687184, 2026-12-04; NEP ~1.2 h per pressure on 96 ranks; SW 0 GPa on 2 test nodes: 8.5 min).
+- Results in `results/`; figure `plot.py` → `eos_amorphous.{pdf,svg,png}` (PRL single column), with the paper's curves as grey
+  reference pixels digitised from the PDFs (`fig2_GAP_pixels.dat`, `figS2_SW_pixels.dat`; axes calibrated from tick marks).
+- SW reproduces Fig. S2 (liquid and both coolings, all pressures; heating differs below melting only because the start structure
+  is the NEP a-Si, not an SW one). `compare_sw.py` + `sw_test/` = the first 0 GPa check.

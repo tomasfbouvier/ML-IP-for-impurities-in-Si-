@@ -1,0 +1,5 @@
+# Time-averaged data for fix avg
+# TimeStep c_thermo_temp c_thermo_press v_rho v_pea
+27000 3054.88 9187.46 2.38559 -3.54572
+28000 2041.42 9502.43 2.46308 -3.70701
+29000 1083.51 9842.43 2.52897 -3.88195

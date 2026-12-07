@@ -1,0 +1,62 @@
+# Restartable melt-quench of the Si NEP (Si/nep.txt), for chains of short jobs (e.g. 15-min test partition).
+#   fresh (restart = none): diamond n x n x n cells -> NVT 30000 K 5000 steps -> NVT 3000 K 5000 steps (steps 0-10000)
+#   cooling: NPT 3000 K -> 1 K, P = 0, from step 10000 to 10000 + ncool. The target T is ramped on the absolute
+#   timestep (run ... upto start/stop), so the ramp is continuous over any number of jobs.
+#   Each job stops cleanly at the timer timeout and writes restart.<step>; the next job continues from it.
+# usage: lmp -in in.mq_restart -var restart none|restart.<step> [-var n 8] [-var ncool 3000000] [-var tlimit 00:13:30]
+variable restart index none
+variable n       index 8
+variable ncool   index 3000000
+variable tlimit  index 00:13:30
+variable seed    index 12345
+variable s0      equal 10000                     # first cooling step
+variable send    equal ${s0}+${ncool}            # last cooling step
+
+units           metal
+boundary        p p p
+variable hasr    equal is_file(${restart})       # 0 for restart = none -> fresh start
+if "${hasr} == 0" then "jump SELF fresh" else "jump SELF cont"
+
+label fresh
+lattice         diamond 5.431
+region          box block 0 ${n} 0 ${n} 0 ${n}
+create_box      1 box
+create_atoms    1 box
+mass            1 28.0855
+jump SELF setup
+
+label cont
+read_restart    ${restart}
+
+label setup
+pair_style      nep
+pair_coeff      * * nep.txt Si
+neighbor        1.0 bin
+neigh_modify    every 1 delay 0 check yes
+timestep        0.0005
+thermo          1000
+thermo_style    custom step temp pe ke press vol density
+thermo_modify   flush yes
+dump            traj all custom 10000 traj.dump id type x y z
+dump_modify     traj sort id append yes
+if "${hasr} == 1" then "jump SELF cool"
+
+# 1) randomise, 2) liquid at 3000 K
+velocity        all create 30000.0 ${seed} mom yes rot yes dist gaussian
+fix             nvt all nvt temp 30000.0 30000.0 0.05
+run             5000
+fix             nvt all nvt temp 3000.0 3000.0 0.05
+run             5000
+unfix           nvt
+write_data      after_3000K.data
+
+# 3) cooling (continues across jobs)
+label cool
+timer           timeout ${tlimit} every 100     # only the cooling is cut; counts from here
+fix             npt all npt temp 3000.0 1.0 0.05 iso 0.0 0.0 0.5
+run             ${send} upto start ${s0} stop ${send}
+write_restart   restart.*
+if "$(step) < ${send}" then "print 'timeout at step $(step) of ${send}, T target ramping; resubmit to continue'" "quit"
+write_data      final_1K.data
+write_dump      all xyz final_1K.xyz modify element Si
+print           "final: pe/atom = $(pe/atoms) eV  density = $(density) g/cm3"

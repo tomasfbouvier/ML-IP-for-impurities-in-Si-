@@ -1,0 +1,114 @@
+LAMMPS (30 Sep 2026 - Update 1)
+OMP_NUM_THREADS environment is not set. Defaulting to 1 thread.
+  using 1 OpenMP thread(s) per MPI task
+# Restartable melt-quench of the Si NEP (Si/nep.txt), for chains of short jobs (e.g. 15-min test partition).
+#   fresh (restart = none): diamond n x n x n cells -> NVT 30000 K 5000 steps -> NVT 3000 K 5000 steps (steps 0-10000)
+#   cooling: NPT 3000 K -> 1 K, P = 0, from step 10000 to 10000 + ncool. The target T is ramped on the absolute
+#   timestep (run ... upto start/stop), so the ramp is continuous over any number of jobs.
+#   Each job stops cleanly at the timer timeout and writes restart.<step>; the next job continues from it.
+# usage: lmp -in in.mq_restart -var restart none|restart.<step> [-var n 8] [-var ncool 3000000] [-var tlimit 00:13:30]
+variable restart index none
+variable n       index 8
+variable ncool   index 3000000
+variable tlimit  index 00:13:30
+variable seed    index 12345
+variable s0      equal 10000                     # first cooling step
+variable send    equal ${s0}+${ncool}            # last cooling step
+variable send    equal 10000+${ncool}            
+variable send    equal 10000+40000            
+
+units           metal
+boundary        p p p
+variable hasr    equal is_file(${restart})       # 0 for restart = none -> fresh start
+variable hasr    equal is_file(restart.13700)       
+if "${hasr} == 0" then "jump SELF fresh" else "jump SELF cont"
+jump SELF cont
+read_restart    ${restart}
+read_restart    restart.13700
+Reading restart file ...
+  restart file = 30 Sep 2026, LAMMPS = 30 Sep 2026
+  restoring atom style atomic from restart
+  orthogonal box = (-0.0086117486 -0.0086117486 -0.0086117486) to (10.870612 10.870612 10.870612)
+  1 by 2 by 2 MPI processor grid
+  pair style nep stores no restart info
+  64 atoms
+  read_restart CPU = 0.001 seconds
+
+label setup
+pair_style      nep
+pair_coeff      * * nep.txt Si
+neighbor        1.0 bin
+neigh_modify    every 1 delay 0 check yes
+timestep        0.0005
+thermo          1000
+thermo_style    custom step temp pe ke press vol density
+thermo_modify   flush yes
+dump            traj all custom 10000 traj.dump id type x y z
+dump_modify     traj sort id append yes
+if "${hasr} == 1" then "jump SELF cool"
+jump SELF cool
+timer           timeout ${tlimit} every 100     # only the cooling is cut; counts from here
+timer           timeout 00:00:05 every 100     
+New timer settings: style=normal  mode=nosync  timeout=00:00:05
+fix             npt all npt temp 3000.0 1.0 0.05 iso 0.0 0.0 0.5
+Resetting global fix info from restart file:
+  fix style: npt, fix ID: npt
+run             ${send} upto start ${s0} stop ${send}
+run             50000 upto start ${s0} stop ${send}
+run             50000 upto start 10000 stop ${send}
+run             50000 upto start 10000 stop 50000
+All restart file global fix info was re-assigned
+Neighbor list info ...
+  update: every = 1 steps, delay = 0 steps, check = yes
+  max neighbors/atom: 2000, page size: 100000
+  master list distance cutoff = 6
+  ghost atom cutoff = 6
+  binsize = 3, bins = 4 4 4
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair nep, perpetual
+      attributes: full, newton on
+      pair build: full/bin/atomonly
+      stencil: full/bin/3d
+      bin: standard
+Per MPI rank memory allocation (min/avg/max) = 3.092 | 3.092 | 3.092 Mbytes
+   Step          Temp          PotEng         KinEng         Press          Volume        Density    
+     13700   3036.0824     -298.43664      24.724         2818.6753      1287.6377      2.3180217    
+     14000   2884.0521     -295.20684      23.485959      6923.2617      1316.6931      2.2668701    
+     15000   2401.439      -297.02564      19.555853      15567.041      1288.6412      2.3162166    
+     16000   2519.3136     -301.42921      20.515751     -22892.816      1335.6238      2.2347402    
+     17000   2433.7794     -297.68207      19.819212      12730.168      1361.2192      2.1927198    
+WARNING: Wall time limit reached (src/timer.cpp:200)
+Loop time of 5.03217 on 4 procs for 4200 steps with 64 atoms
+
+Performance: 36.056 ns/day, 0.666 hours/ns, 834.629 timesteps/s, 53.416 katom-step/s
+99.8% CPU use with 4 MPI tasks x 1 OpenMP threads
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 2.8913     | 3.7027     | 4.589      |  42.0 | 73.58
+Neigh   | 0.0068629  | 0.0069805  | 0.0070615  |   0.1 |  0.14
+Comm    | 0.36985    | 1.2565     | 2.0684     |  72.1 | 24.97
+Output  | 8.8019e-05 | 0.00012051 | 0.00021714 |   0.0 |  0.00
+Modify  | 0.044588   | 0.049148   | 0.053092   |   1.8 |  0.98
+Other   |            | 0.01672    |            |       |  0.33
+
+Nlocal:             16 ave          17 max          15 min
+Histogram: 1 0 0 0 0 2 0 0 0 1
+Nghost:         317.75 ave         327 max         307 min
+Histogram: 1 0 0 0 1 0 0 1 0 1
+Neighs:              0 ave           0 max           0 min
+Histogram: 4 0 0 0 0 0 0 0 0 0
+FullNghs:          669 ave         694 max         638 min
+Histogram: 1 0 0 1 0 0 0 0 1 1
+
+Total # of neighbors = 2676
+Ave neighs/atom = 41.8125
+Neighbor list builds = 123
+Dangerous builds = 0
+write_restart   restart.*
+System init for write_restart ...
+if "$(step) < ${send}" then "print 'timeout at step $(step) of ${send}, T target ramping; resubmit to continue'" "quit"
+print 'timeout at step $(step) of ${send}, T target ramping; resubmit to continue'
+timeout at step 17900 of 50000, T target ramping; resubmit to continue
+quit
